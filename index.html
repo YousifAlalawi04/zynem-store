@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zynem | زينم</title>
-  <meta name="claude:search" content="Zynem is a bilingual Arabic and English website for a fine jewelry and diamond designer in Bahrain. Visitors browse engagement rings and diamond pieces by cut, design their own ring with a live preview, book a private appointment and send orders on WhatsApp. Deep green and white design with a large faceted diamond that catches the light as the pointer moves. Like a luxury jeweler's Shopify store.">
+  <meta name="claude:search" content="Zynem is a bilingual Arabic and English website for a fine jewelry and diamond designer in Bahrain, in an elegant editorial style. Visitors browse engagement rings and diamond pieces by cut, design their own ring with a live preview, book a private appointment and send orders on WhatsApp. Deep green and champagne design with large serif and italic titles, a photo collage hero with a faceted diamond that catches the light. Like a luxury jeweler's Shopify or Webflow store.">
   <meta name="description" content="Zynem fine jewelry and diamonds, Bahrain. Private appointments, custom and investment pieces.">
-  <meta name="theme-color" content="#1D433F">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231D433F'/%3E%3Cpath d='M20 26h24l-12 18z M20 26l5-6h14l5 6' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#1F4541">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231F4541'/%3E%3Cpath d='M20 26h24l-12 18z M20 26l5-6h14l5 6' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Manrope:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,12 +18,14 @@
 
   <header class="top">
     <a class="brand" href="#" aria-label="Zynem">
-      <!-- To use your real logo: put it in images/logo.png and replace this span with <img src="images/logo.png" alt="Zynem"> -->
+      <!-- Real logo: put it in images/logo.png and replace the two spans with <img src="images/logo.png" alt="Zynem"> -->
       <span class="brand-ar">زينم</span>
       <span class="brand-en">ZYNEM</span>
     </a>
     <nav class="nav" aria-label="Main">
+      <a href="#selection" data-i18n="navNew">New</a>
       <a href="#shop" data-i18n="navShop">Collection</a>
+      <a href="#bridal" data-i18n="navBridal">Bridal</a>
       <a href="#design" data-i18n="navDesign">Design your own</a>
       <a href="#visit" data-i18n="navVisit">Appointments</a>
     </nav>
@@ -41,24 +43,46 @@
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero" id="hero">
       <div class="hero-text">
         <p class="hero-kicker" data-i18n="heroKicker">Fine jewelry and diamonds, Bahrain</p>
-        <h1 data-i18n="heroTitle">Diamonds designed around your story</h1>
-        <p class="hero-sub" data-i18n="heroSub">Engagement rings, bridal sets and investment pieces. Choose from the collection, or design your own with us.</p>
+        <h1 data-i18n-html="heroTitle">Unique and <em>timeless</em> diamond pieces, <em>designed</em> for you</h1>
+        <p class="hero-sub" data-i18n="heroSub">Engagement rings, bridal sets and investment pieces, made by our designer by private appointment.</p>
         <div class="hero-actions">
-          <a class="btn btn-light" href="#shop" data-i18n="heroShop">View the collection</a>
-          <a class="btn btn-line" href="#visit" data-i18n="heroVisit">Book a private appointment</a>
+          <a class="btn btn-champ" href="#shop" data-i18n="heroShop">Shop the collection</a>
+          <a class="link-line" href="#visit" data-i18n="heroVisit">Book a private appointment</a>
         </div>
       </div>
-      <div class="gem-stage" id="gemStage" aria-hidden="true">
-        <svg id="gem" viewBox="0 0 600 520"></svg>
+      <div class="collage" id="gemStage">
+        <figure class="frame frame-main" id="heroMain">
+          <svg id="gem" viewBox="0 0 600 520" aria-hidden="true"></svg>
+        </figure>
+        <figure class="frame frame-small" id="heroSmall"></figure>
+        <p class="collage-caption" id="heroCaption" data-i18n="heroCaption">Move over the diamond</p>
       </div>
     </section>
 
+    <!-- SELECTION ROW -->
+    <section class="selection" id="selection" aria-labelledby="selTitle">
+      <div class="sel-intro">
+        <h2 id="selTitle" data-i18n-html="selTitle">Our selection of <em>jewellery</em></h2>
+        <p data-i18n="selP">New pieces and bridal favourites, chosen by our designer this season.</p>
+        <a class="btn btn-outline" href="#shop" data-i18n="viewAll">View all pieces</a>
+        <div class="sel-arrows">
+          <button type="button" class="arrow" id="selPrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="arrow" id="selNext" aria-label="Next">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="sel-row" id="selRow" tabindex="0" aria-label="Selected pieces"></div>
+    </section>
+
+    <!-- FULL COLLECTION -->
     <section class="shop" id="shop" aria-labelledby="shopTitle">
       <div class="shop-head">
-        <h2 id="shopTitle" data-i18n="shopTitle">The collection</h2>
+        <h2 id="shopTitle" data-i18n-html="shopTitle">The <em>collection</em></h2>
         <label class="search">
           <span class="sr" data-i18n="search">Search</span>
           <input id="searchInput" type="search" data-i18n-ph="searchPh" placeholder="Search by name, cut or metal">
@@ -71,29 +95,45 @@
       <p class="empty" id="emptyMsg" hidden></p>
     </section>
 
+    <!-- BRIDAL FEATURE -->
+    <section class="bridal" id="bridal" aria-labelledby="bridalTitle">
+      <figure class="frame bridal-frame" id="bridalArt"></figure>
+      <div class="bridal-text">
+        <p class="hero-kicker" data-i18n="bridalKicker">Our brides</p>
+        <h2 id="bridalTitle" data-i18n-html="bridalTitle">The <em>bridal</em> collection</h2>
+        <p data-i18n="bridalP">Solitaires, matching bands and full bridal sets. Come with your mother, your sister or your best friend, and choose together in a private appointment.</p>
+        <div class="hero-actions">
+          <button class="btn btn-champ" type="button" id="bridalShop" data-i18n="bridalShop">See bridal pieces</button>
+          <a class="link-line" href="#visit" data-i18n="heroVisit">Book a private appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN YOUR OWN -->
     <section class="design" id="design" aria-labelledby="designTitle">
       <div class="design-preview">
         <div class="design-art" id="designArt"></div>
         <p class="design-summary" id="designSummary"></p>
       </div>
       <div class="design-controls">
-        <h2 id="designTitle" data-i18n="designTitle">Design your own ring</h2>
+        <h2 id="designTitle" data-i18n-html="designTitle">Design <em>your own</em> ring</h2>
         <p data-i18n="designP">Pick a cut, a metal and a size. We send you real stone options and a price on WhatsApp.</p>
         <fieldset class="choice" id="dShape"><legend data-i18n="cut">Cut</legend></fieldset>
         <fieldset class="choice" id="dMetal"><legend data-i18n="metal">Metal</legend></fieldset>
         <fieldset class="choice" id="dCarat"><legend data-i18n="carat">Carat</legend></fieldset>
         <label class="field"><span data-i18n="dNote">Anything else? (optional)</span>
           <textarea id="dNoteInput" rows="2" data-i18n-ph="dNotePh" placeholder="Budget, engraving, ring size..."></textarea></label>
-        <button class="btn btn-wa" type="button" id="sendDesign">
+        <button class="btn btn-green" type="button" id="sendDesign">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
           <span data-i18n="sendDesign">Send my design on WhatsApp</span>
         </button>
       </div>
     </section>
 
+    <!-- APPOINTMENTS -->
     <section class="visit" id="visit" aria-labelledby="visitTitle">
       <div class="visit-text">
-        <h2 id="visitTitle" data-i18n="visitTitle">Private appointments only</h2>
+        <h2 id="visitTitle" data-i18n-html="visitTitle">Private <em>appointments</em> only</h2>
         <p data-i18n="visitP">Meet our designer, see the stones in person, and take your time. Book a time and we confirm on WhatsApp.</p>
       </div>
       <form class="visit-form" id="visitForm" novalidate>
@@ -115,11 +155,18 @@
             <option value="other" data-i18n="forOther">Something else</option>
           </select></label>
         <p class="form-error" id="visitError" hidden data-i18n="visitError">Please write your name and choose a day.</p>
-        <button class="btn btn-wa" type="submit">
+        <button class="btn btn-green" type="submit">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
           <span data-i18n="bookWa">Request appointment on WhatsApp</span>
         </button>
       </form>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="insta" aria-labelledby="instaTitle">
+      <h2 id="instaTitle" data-i18n-html="instaTitle">Follow us on <em>Instagram</em></h2>
+      <a class="insta-handle" id="instaHandle" href="#" target="_blank" rel="noopener">@zynem_bh</a>
+      <div class="insta-row" id="instaRow"></div>
     </section>
   </main>
 
@@ -152,7 +199,7 @@
         <label class="field"><span data-i18n="fArea">Area</span><input name="area" required data-i18n-ph="fAreaPh" placeholder="e.g. Riffa, Block 901"></label>
         <label class="field"><span data-i18n="fNote">Note (optional)</span><textarea name="note" rows="2" data-i18n-ph="fNotePh" placeholder="Ring size, gift wrap, delivery time..."></textarea></label>
         <p class="form-error" id="formError" hidden data-i18n="formError">Please write your name and area.</p>
-        <button class="btn btn-wa" type="submit">
+        <button class="btn btn-green" type="submit">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
           <span data-i18n="orderWa">Send order on WhatsApp</span>
         </button>

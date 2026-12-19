@@ -12,5 +12,13 @@ const CONFIG = {
   showSampleNote: true,
   // Online payment (Phase 8). Keep false until card / BenefitPay checkout is ready.
   onlinePayment: false,
-  defaultLanguage: "ar"
+  defaultLanguage: "ar",
+  // Your own photos for the big frames. Put them in the images folder and write the path.
+  // Leave "" to show the built-in diamond drawings.
+  images: {
+    heroMain: "",    // big hero photo, tall (4:5), e.g. "images/hero.jpg"  (empty = moving diamond)
+    heroSmall: "",   // small hero photo, tall (3:4)
+    bridal: "",      // bridal section photo, tall (4:5)
+    instagram: []    // up to 6 square photos, e.g. ["images/insta-1.jpg", "images/insta-2.jpg"]
+  }
 };

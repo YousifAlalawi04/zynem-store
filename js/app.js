@@ -4,12 +4,18 @@
 
   const TEXT = {
     en: {
-      skip: "Skip to shop", navShop: "Collection", navDesign: "Design your own", navVisit: "Appointments",
+      skip: "Skip to shop", navNew: "New", navShop: "Collection", navBridal: "Bridal", navDesign: "Design your own", navVisit: "Appointments",
       heroKicker: "Fine jewelry and diamonds, Bahrain",
-      heroTitle: "Diamonds designed around your story",
-      heroSub: "Engagement rings, bridal sets and investment pieces. Choose from the collection, or design your own with us.",
-      heroShop: "View the collection", heroVisit: "Book a private appointment",
-      shopTitle: "The collection", search: "Search", searchPh: "Search by name, cut or metal",
+      heroTitle: "Unique and <em>timeless</em> diamond pieces, <em>designed</em> for you",
+      heroSub: "Engagement rings, bridal sets and investment pieces, made by our designer by private appointment.",
+      heroShop: "Shop the collection", heroVisit: "Book a private appointment", heroCaption: "Move over the diamond",
+      selTitle: "Our selection of <em>jewellery</em>", selP: "New pieces and bridal favourites, chosen by our designer this season.", viewAll: "View all pieces",
+      prev: "Previous", next: "Next",
+      bridalKicker: "Our brides", bridalTitle: "The <em>bridal</em> collection",
+      bridalP: "Solitaires, matching bands and full bridal sets. Come with your mother, your sister or your best friend, and choose together in a private appointment.",
+      bridalShop: "See bridal pieces", bridalShowing: "Showing bridal pieces",
+      instaTitle: "Follow us on <em>Instagram</em>",
+      shopTitle: "The <em>collection</em>", search: "Search", searchPh: "Search by name, cut or metal",
       sampleNote: "Sample pieces for now. Real Zynem pieces coming soon.",
       empty: "No pieces match. Try another word, or choose \"All\" and \"All cuts\".",
       all: "All", engagement: "Engagement", rings: "Rings", necklaces: "Necklaces", earrings: "Earrings", bracelets: "Bracelets", sets: "Sets",
@@ -22,10 +28,10 @@
       wishAdd: "Saved to your wishlist", wishRemove: "Removed from your wishlist",
       wishEmpty: "Your wishlist is empty. Tap the heart on a piece to save it.",
       wishShowing: "Showing your wishlist", wishShowAll: "Showing all pieces",
-      designTitle: "Design your own ring", designP: "Pick a cut, a metal and a size. We send you real stone options and a price on WhatsApp.",
+      designTitle: "Design <em>your own</em> ring", designP: "Pick a cut, a metal and a size. We send you real stone options and a price on WhatsApp.",
       dNote: "Anything else? (optional)", dNotePh: "Budget, engraving, ring size...", sendDesign: "Send my design on WhatsApp",
       designMsg: "Hello Zynem, I would like to design a ring:",
-      visitTitle: "Private appointments only",
+      visitTitle: "Private <em>appointments</em> only",
       visitP: "Meet our designer, see the stones in person, and take your time. Book a time and we confirm on WhatsApp.",
       vDate: "Day", vTime: "Time", morning: "Morning", evening: "Evening", vFor: "I am looking for",
       forEngagement: "An engagement ring", forBridal: "A bridal set", forCustom: "A custom design", forInvestment: "An investment piece", forOther: "Something else",
@@ -41,12 +47,18 @@
       waTotalKnown: "Total of priced pieces", opened: "Opening WhatsApp", lang: "عربي", wishlist: "Wishlist", bag: "Selection"
     },
     ar: {
-      skip: "انتقل إلى المجموعة", navShop: "المجموعة", navDesign: "صمّمي خاتمك", navVisit: "المواعيد",
+      skip: "انتقل إلى المجموعة", navNew: "الجديد", navShop: "المجموعة", navBridal: "العرائس", navDesign: "صمّمي خاتمك", navVisit: "المواعيد",
       heroKicker: "مجوهرات راقية وألماس، البحرين",
-      heroTitle: "ألماس يُصمَّم حول قصتك",
-      heroSub: "خواتم خطوبة، أطقم عرائس، وقطع استثمارية. اختاري من المجموعة، أو صمّمي قطعتك معنا.",
-      heroShop: "شاهدي المجموعة", heroVisit: "احجزي موعداً خاصاً",
-      shopTitle: "المجموعة", search: "بحث", searchPh: "ابحثي بالاسم أو القصة أو المعدن",
+      heroTitle: "قطع ألماس <em>فريدة</em>، صُمّمت <em>لكِ</em>",
+      heroSub: "خواتم خطوبة، أطقم عرائس، وقطع استثمارية، تصنعها مصممتنا في مواعيد خاصة.",
+      heroShop: "تسوّقي المجموعة", heroVisit: "احجزي موعداً خاصاً", heroCaption: "حرّكي المؤشر فوق الألماسة",
+      selTitle: "مختاراتنا من <em>المجوهرات</em>", selP: "قطع جديدة ومفضّلات العرائس، اختارتها مصممتنا لهذا الموسم.", viewAll: "شاهدي كل القطع",
+      prev: "السابق", next: "التالي",
+      bridalKicker: "عرائسنا", bridalTitle: "مجموعة <em>العرائس</em>",
+      bridalP: "خواتم سوليتير، دبل متناسقة، وأطقم عرائس كاملة. تعالي مع والدتك أو أختك أو صديقتك، واختاري معهن في موعد خاص.",
+      bridalShop: "شاهدي قطع العرائس", bridalShowing: "عرض قطع العرائس",
+      instaTitle: "تابعينا على <em>إنستغرام</em>",
+      shopTitle: "<em>المجموعة</em>", search: "بحث", searchPh: "ابحثي بالاسم أو القصة أو المعدن",
       sampleNote: "قطع تجريبية حالياً. قطع زينم الحقيقية قريباً.",
       empty: "لا توجد قطع مطابقة. جربي كلمة أخرى، أو اختاري \"الكل\" و\"كل القصّات\".",
       all: "الكل", engagement: "خطوبة", rings: "خواتم", necklaces: "قلائد", earrings: "أقراط", bracelets: "أساور", sets: "أطقم",
@@ -59,10 +71,10 @@
       wishAdd: "تم الحفظ في المفضلة", wishRemove: "تمت الإزالة من المفضلة",
       wishEmpty: "المفضلة فارغة. اضغطي على القلب لحفظ قطعة.",
       wishShowing: "عرض المفضلة", wishShowAll: "عرض كل القطع",
-      designTitle: "صمّمي خاتمك بنفسك", designP: "اختاري القصّة والمعدن والحجم. نرسل لك خيارات أحجار حقيقية والسعر على واتساب.",
+      designTitle: "صمّمي <em>خاتمك</em> بنفسك", designP: "اختاري القصّة والمعدن والحجم. نرسل لك خيارات أحجار حقيقية والسعر على واتساب.",
       dNote: "إضافات؟ (اختياري)", dNotePh: "الميزانية، نقش، مقاس الخاتم...", sendDesign: "أرسلي تصميمي عبر واتساب",
       designMsg: "مرحباً زينم، أود تصميم خاتم:",
-      visitTitle: "مواعيد خاصة فقط",
+      visitTitle: "مواعيد <em>خاصة</em> فقط",
       visitP: "قابلي مصممتنا، شاهدي الأحجار بنفسك، وخذي وقتك. احجزي موعداً ونؤكده لك على واتساب.",
       vDate: "اليوم", vTime: "الوقت", morning: "صباحاً", evening: "مساءً", vFor: "أبحث عن",
       forEngagement: "خاتم خطوبة", forBridal: "طقم عروس", forCustom: "تصميم خاص", forInvestment: "قطعة استثمارية", forOther: "شيء آخر",
@@ -97,7 +109,7 @@
 
   const state = {
     lang: store.get("lang", CONFIG.defaultLanguage || "ar"),
-    cat: "all", shape: null, query: "", onlyWish: false,
+    cat: "all", shape: null, query: "", onlyWish: false, onlyBridal: false,
     cart: store.get("cart", []).filter(l => PRODUCTS.some(p => p.id === l.id)),
     wish: store.get("wish", []).filter(id => PRODUCTS.some(p => p.id === id)),
     design: { shape: "oval", metal: "white", carat: "1" }
@@ -246,12 +258,14 @@
     const html = document.documentElement;
     html.lang = state.lang; html.dir = state.lang === "ar" ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); }); // fixed text from TEXT only
+    $("#selPrev").setAttribute("aria-label", t("prev")); $("#selNext").setAttribute("aria-label", t("next"));
     document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
     $("#langBtn").textContent = t("lang");
     $("#langBtn").setAttribute("aria-label", state.lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
     $("#wishBtn").setAttribute("aria-label", t("wishlist")); $("#cartBtn").setAttribute("aria-label", t("bag"));
     $("#crLine").textContent = CONFIG.cr ? `${t("crLabel")} ${CONFIG.cr}` : "";
-    renderFilters(); renderGrid(); renderBag(); renderDesign();
+    renderFilters(); renderGrid(); renderSelection(); renderBag(); renderDesign(); renderArt();
   }
 
   /* ---------- Collection ---------- */
@@ -267,28 +281,71 @@
       (state.cat === "all" || p.category === state.cat) &&
       (!state.shape || p.shape === state.shape) &&
       (!state.onlyWish || state.wish.includes(p.id)) &&
+      (!state.onlyBridal || p.tag === "bridal" || p.category === "engagement" || p.category === "sets") &&
       (!q || [p.name.en, p.name.ar, TEXT.en[p.shape], TEXT.ar[p.shape], TEXT.en[p.metal], TEXT.ar[p.metal], TEXT.en[p.category], TEXT.ar[p.category], p.color, p.clarity]
         .join(" ").toLowerCase().includes(q)));
   }
   const heartSvg = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>`;
-  function renderGrid() {
-    const list = visible();
-    $("#sampleNote").hidden = !CONFIG.showSampleNote;
-    $("#grid").innerHTML = list.map(p => `
-      <article class="item">
-        <div class="item-frame">
-          <button class="item-media" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.name[state.lang])}">${media(p)}</button>
-          ${p.tag ? `<span class="tag ${esc(p.tag)}">${t(p.tag)}</span>` : ""}
+  function card(p) {
+    return `
+      <article class="card">
+        <div class="card-frame">
+          <button class="card-media" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.name[state.lang])}">${media(p)}</button>
+          ${p.tag ? `<span class="tag tag-${esc(p.tag)}">${t(p.tag)}</span>` : ""}
           <button class="heart" type="button" data-wish="${esc(p.id)}" aria-pressed="${state.wish.includes(p.id)}" aria-label="${t("wishlist")}">${heartSvg}</button>
         </div>
-        <h3 class="item-name">${esc(p.name[state.lang])}</h3>
+        <h3 class="card-name">${esc(p.name[state.lang])}</h3>
         <p class="specs">${esc(specLine(p))}</p>
         <span class="price ${p.price == null ? "pon" : ""}">${priceText(p)}</span>
         <button class="add" type="button" data-add="${esc(p.id)}">${t("add")}</button>
-      </article>`).join("");
+      </article>`;
+  }
+  function renderGrid() {
+    const list = visible();
+    $("#sampleNote").hidden = !CONFIG.showSampleNote;
+    $("#grid").innerHTML = list.map(card).join("");
     const empty = $("#emptyMsg");
     empty.hidden = list.length > 0;
     empty.textContent = state.onlyWish && !state.wish.length ? t("wishEmpty") : t("empty");
+  }
+  // "Our selection" row: tagged pieces first, then the rest, up to 8
+  function renderSelection() {
+    const tagged = PRODUCTS.filter(p => p.tag), rest = PRODUCTS.filter(p => !p.tag);
+    $("#selRow").innerHTML = [...tagged, ...rest].slice(0, 8).map(card).join("");
+  }
+  function scrollSel(dir) {
+    const row = $("#selRow"), c = row.querySelector(".card");
+    const step = c ? c.getBoundingClientRect().width + 24 : 300;
+    const rtl = document.documentElement.dir === "rtl";
+    row.scrollBy({ left: dir * step * (rtl ? -1 : 1), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
+  /* ---------- Pictures in the hero, bridal and Instagram frames ---------- */
+  const IMG = (CONFIG.images || {});
+  const photo = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`;
+  function renderArt() {
+    const main = $("#heroMain");
+    if (IMG.heroMain) { main.classList.add("has-photo"); if (!main.querySelector("img")) main.insertAdjacentHTML("beforeend", photo(IMG.heroMain, "Zynem")); $("#heroCaption").hidden = true; }
+    $("#heroSmall").innerHTML = IMG.heroSmall ? photo(IMG.heroSmall, "Zynem") : art({ category: "rings", shape: "oval", metal: "rose", carat: 1.5 });
+    $("#bridalArt").innerHTML = IMG.bridal ? photo(IMG.bridal, t("bridalKicker")) : art({ category: "sets", shape: "pear", metal: "white" });
+    const insta = `https://instagram.com/${CONFIG.instagram}`;
+    const pics = IMG.instagram || [];
+    const fallback = [["rings", "marquise", "rose"], ["earrings", "round", "white"], ["necklaces", "pear", "yellow"], ["engagement", "radiant", "white"], ["bracelets", "round", "yellow"], ["rings", "emerald", "white"]];
+    $("#instaRow").innerHTML = fallback.map((f, i) =>
+      `<a href="${insta}" target="_blank" rel="noopener" aria-label="Instagram">${pics[i] ? photo(pics[i], "Zynem Instagram") : art({ category: f[0], shape: f[1], metal: f[2] })}</a>`).join("");
+    $("#instaHandle").textContent = "@" + CONFIG.instagram; $("#instaHandle").href = insta;
+  }
+  // Frames uncover once when they scroll into view
+  function reveal() {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const els = document.querySelectorAll(".frame-small, .bridal-frame, .design-preview");
+    // watch the parent (a hidden frame can't be seen by the observer itself)
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.querySelectorAll(":scope > .reveal").forEach(el => el.classList.add("in"));
+      io.unobserve(e.target);
+    }), { threshold: .15 });
+    els.forEach(el => { el.classList.add("reveal"); io.observe(el.parentElement); });
   }
 
   /* ---------- Product window ---------- */
@@ -362,11 +419,11 @@
   function renderDesign() {
     const d = state.design;
     $("#dShape").innerHTML = `<legend>${t("cut")}</legend>` + SHAPES.map(s =>
-      `<button class="chip" type="button" data-dshape="${s}" aria-pressed="${d.shape === s}">${shapeIcon(s)}${t(s)}</button>`).join("");
+      `<button class="pill" type="button" data-dshape="${s}" aria-pressed="${d.shape === s}">${shapeIcon(s)}${t(s)}</button>`).join("");
     $("#dMetal").innerHTML = `<legend>${t("metal")}</legend>` + Object.keys(METALS).map(m =>
-      `<button class="chip" type="button" data-dmetal="${m}" aria-pressed="${d.metal === m}"><span class="metal-dot" style="background:linear-gradient(135deg,${METALS[m][0]},${METALS[m][2]})"></span>${t(m)}</button>`).join("");
+      `<button class="pill" type="button" data-dmetal="${m}" aria-pressed="${d.metal === m}"><span class="metal-dot" style="background:linear-gradient(135deg,${METALS[m][0]},${METALS[m][2]})"></span>${t(m)}</button>`).join("");
     $("#dCarat").innerHTML = `<legend>${t("carat")}</legend>` + CARATS.map(c =>
-      `<button class="chip" type="button" data-dcarat="${c}" aria-pressed="${d.carat === c}">${c} ${t("ct")}</button>`).join("");
+      `<button class="pill" type="button" data-dcarat="${c}" aria-pressed="${d.carat === c}">${c} ${t("ct")}</button>`).join("");
     $("#designArt").innerHTML = art({ category: "engagement", shape: d.shape, metal: d.metal, carat: d.carat });
     $("#designSummary").textContent = `${t(d.shape)} · ${d.carat} ${t("ct")} · ${t(d.metal)}`;
   }
@@ -412,14 +469,14 @@
   document.addEventListener("click", e => {
     const el = e.target.closest("button"); if (!el) return;
     const ds = el.dataset;
-    if (ds.cat) { state.cat = ds.cat; renderFilters(); renderGrid(); }
+    if (ds.cat) { state.cat = ds.cat; state.onlyBridal = false; renderFilters(); renderGrid(); }
     else if (ds.shape !== undefined) { state.shape = ds.shape || null; renderFilters(); renderGrid(); }
     else if (ds.open) openProduct(ds.open);
     else if (ds.add) addToCart(ds.add, 1);
     else if (ds.wish) {
       const id = ds.wish, has = state.wish.includes(id);
       state.wish = has ? state.wish.filter(w => w !== id) : [...state.wish, id];
-      save(); el.setAttribute("aria-pressed", !has); renderBag(); bump($("#wishCount"));
+      save(); document.querySelectorAll(`[data-wish="${CSS.escape(id)}"]`).forEach(b => b.setAttribute("aria-pressed", !has)); renderBag(); bump($("#wishCount"));
       toast(t(has ? "wishRemove" : "wishAdd"));
       if (state.onlyWish) renderGrid();
     }
@@ -467,9 +524,17 @@
     openWa(out.join("\n"));
   });
 
+  $("#selPrev").addEventListener("click", () => scrollSel(-1));
+  $("#selNext").addEventListener("click", () => scrollSel(1));
+  $("#bridalShop").addEventListener("click", () => {
+    state.onlyBridal = true; state.cat = "all"; state.shape = null; state.onlyWish = false;
+    renderFilters(); renderGrid(); toast(t("bridalShowing")); $("#shop").scrollIntoView();
+  });
+
   const insta = `https://instagram.com/${CONFIG.instagram}`;
   $("#footInsta").href = insta; $("#footWa").href = waLink("");
 
   applyLang();
   buildGem();
+  reveal();
 })();
