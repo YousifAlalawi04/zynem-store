@@ -1,87 +1,69 @@
-// Zynem products. To add a product, copy one block, change the values, and keep the commas.
-// image: put the photo in the images folder and write its path, e.g. "images/dana-ring.jpg".
-// Leave image as "" to show the built-in drawing until you have a photo.
-// category: rings, necklaces, earrings, bracelets
-// tag: "new", "best", or ""
+// Zynem products. These are SAMPLE products. Replace them with your real pieces.
+// To add a product: copy one block { ... }, change the values, keep the commas.
+//
+// category: engagement, rings, necklaces, earrings, bracelets, sets
+// shape:    round, oval, pear, marquise, radiant, emerald, princess, cushion
+// metal:    white, yellow, rose   (18k gold)
+// carat:    diamond weight, e.g. 1 or 1.5 (for earrings / bracelets write the total)
+// color:    diamond color, e.g. "E"        clarity: e.g. "VVS2"
+// price:    a number in BHD, e.g. 1250  — or null to show "Price on request"
+// image:    "images/your-photo.jpg"       — or "" to show the built-in drawing
+// tag:      "new", "bridal", or ""
 const PRODUCTS = [
   {
-    id: "dana-ring",
+    id: "marquise-solitaire",
+    category: "engagement",
+    name: { en: "Marquise solitaire", ar: "خاتم ماركيز سوليتير" },
+    shape: "marquise", carat: 1, color: "E", clarity: "VVS2", metal: "rose",
+    price: null, image: "", tag: "bridal"
+  },
+  {
+    id: "oval-hidden-halo",
+    category: "engagement",
+    name: { en: "Oval hidden halo", ar: "خاتم بيضاوي بهالة مخفية" },
+    shape: "oval", carat: 1.5, color: "F", clarity: "VS1", metal: "white",
+    price: null, image: "", tag: "new"
+  },
+  {
+    id: "radiant-ring",
     category: "rings",
-    name: { en: "Dana pearl ring", ar: "خاتم دانة" },
-    material: { en: "18k gold plated, freshwater pearl", ar: "مطلي ذهب عيار 18، لؤلؤ مياه عذبة" },
-    price: 24.5,
-    sizes: ["5", "6", "7", "8"],
-    image: "",
-    tag: "new"
+    name: { en: "Radiant cut ring", ar: "خاتم راديانت" },
+    shape: "radiant", carat: 2, color: "F", clarity: "VS1", metal: "white",
+    price: null, image: "", tag: ""
   },
   {
-    id: "hayrat-necklace",
-    category: "necklaces",
-    name: { en: "Hayrat necklace", ar: "قلادة هيرات" },
-    material: { en: "Gold plated chain, three pearls", ar: "سلسلة مطلية بالذهب، ثلاث لؤلؤات" },
-    price: 38.0,
-    sizes: [],
-    image: "",
-    tag: "best"
-  },
-  {
-    id: "lulu-earrings",
-    category: "earrings",
-    name: { en: "Lulu drop earrings", ar: "حلق لولو" },
-    material: { en: "Sterling silver 925, pearl drop", ar: "فضة 925، لؤلؤة متدلية" },
-    price: 19.75,
-    sizes: [],
-    image: "",
-    tag: "best"
-  },
-  {
-    id: "nahma-bracelet",
-    category: "bracelets",
-    name: { en: "Nahma bracelet", ar: "سوار نهمة" },
-    material: { en: "18k gold plated, adjustable", ar: "مطلي ذهب عيار 18، قابل للتعديل" },
-    price: 27.0,
-    sizes: ["S", "M", "L"],
-    image: "",
-    tag: ""
-  },
-  {
-    id: "sitra-ring",
+    id: "emerald-ring",
     category: "rings",
-    name: { en: "Sitra twist ring", ar: "خاتم سترة" },
-    material: { en: "Gold plated silver 925", ar: "فضة 925 مطلية بالذهب" },
-    price: 15.5,
-    sizes: ["5", "6", "7", "8"],
-    image: "",
-    tag: ""
+    name: { en: "Emerald cut ring", ar: "خاتم قصة الزمرد" },
+    shape: "emerald", carat: 1.2, color: "E", clarity: "VVS1", metal: "yellow",
+    price: 2850, image: "", tag: "new"
   },
   {
-    id: "muharraq-necklace",
+    id: "pear-pendant",
     category: "necklaces",
-    name: { en: "Muharraq pendant", ar: "قلادة المحرق" },
-    material: { en: "18k gold plated, single pearl", ar: "مطلي ذهب عيار 18، لؤلؤة واحدة" },
-    price: 29.0,
-    sizes: [],
-    image: "",
-    tag: "new"
+    name: { en: "Pear drop pendant", ar: "قلادة الكمثرى" },
+    shape: "pear", carat: 0.7, color: "G", clarity: "VS2", metal: "yellow",
+    price: 1250, image: "", tag: ""
   },
   {
-    id: "qamar-earrings",
+    id: "round-studs",
     category: "earrings",
-    name: { en: "Qamar hoops", ar: "حلق قمر" },
-    material: { en: "Gold plated, small pearls", ar: "مطلي بالذهب، لؤلؤ صغير" },
-    price: 22.0,
-    sizes: [],
-    image: "",
-    tag: "new"
+    name: { en: "Round diamond studs", ar: "حلق ألماس دائري" },
+    shape: "round", carat: 1, color: "G", clarity: "VS2", metal: "white",
+    price: 890, image: "", tag: ""
   },
   {
-    id: "bahar-bracelet",
+    id: "tennis-bracelet",
     category: "bracelets",
-    name: { en: "Bahar pearl bracelet", ar: "سوار بحر" },
-    material: { en: "Freshwater pearls, gold clasp", ar: "لؤلؤ مياه عذبة، قفل ذهبي" },
-    price: 33.5,
-    sizes: ["S", "M", "L"],
-    image: "",
-    tag: ""
+    name: { en: "Tennis bracelet", ar: "سوار تنس" },
+    shape: "round", carat: 3, color: "G", clarity: "VS", metal: "white",
+    price: 2400, image: "", tag: ""
+  },
+  {
+    id: "bridal-set",
+    category: "sets",
+    name: { en: "Bridal pear set", ar: "طقم عروس الكمثرى" },
+    shape: "pear", carat: 4.5, color: "F", clarity: "VS1", metal: "white",
+    price: null, image: "", tag: "bridal"
   }
 ];

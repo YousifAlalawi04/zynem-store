@@ -1,172 +1,294 @@
-/* Zynem store app. Text for both languages is in TEXT below. */
+/* Zynem store app. All words for both languages are in TEXT below. */
 (function () {
   "use strict";
 
   const TEXT = {
     en: {
-      skip: "Skip to shop", navShop: "Shop", navStory: "Our story",
-      heroTitle: "Pearls of the Gulf, made for every day",
-      heroSub: "Gold and pearl pieces, designed in Bahrain. Choose what you love and order in one message on WhatsApp.",
-      heroShop: "Shop the collection", heroInsta: "See us on Instagram",
-      shopTitle: "The collection", search: "Search", searchPh: "Search jewelry",
-      empty: "No pieces match your search. Try another word or choose \"All\".",
-      all: "All", rings: "Rings", necklaces: "Necklaces", earrings: "Earrings", bracelets: "Bracelets",
-      new: "New", best: "Best seller",
-      add: "Add to bag", added: "Added to your bag", choose: "Choose a size", size: "Size", qty: "Amount",
+      skip: "Skip to shop", navShop: "Collection", navDesign: "Design your own", navVisit: "Appointments",
+      heroKicker: "Fine jewelry and diamonds, Bahrain",
+      heroTitle: "Diamonds designed around your story",
+      heroSub: "Engagement rings, bridal sets and investment pieces. Choose from the collection, or design your own with us.",
+      heroShop: "View the collection", heroVisit: "Book a private appointment",
+      shopTitle: "The collection", search: "Search", searchPh: "Search by name, cut or metal",
+      sampleNote: "Sample pieces for now. Real Zynem pieces coming soon.",
+      empty: "No pieces match. Try another word, or choose \"All\" and \"All cuts\".",
+      all: "All", engagement: "Engagement", rings: "Rings", necklaces: "Necklaces", earrings: "Earrings", bracelets: "Bracelets", sets: "Sets",
+      allCuts: "All cuts",
+      round: "Round", oval: "Oval", pear: "Pear", marquise: "Marquise", radiant: "Radiant", emerald: "Emerald", princess: "Princess", cushion: "Cushion",
+      white: "White gold", yellow: "Yellow gold", rose: "Rose gold",
+      new: "New", bridal: "Bridal",
+      ct: "ct", cut: "Cut", carat: "Carat", color: "Color", clarity: "Clarity", metal: "Metal",
+      pon: "Price on request", add: "Add to selection", added: "Added to your selection", qty: "Amount",
       wishAdd: "Saved to your wishlist", wishRemove: "Removed from your wishlist",
       wishEmpty: "Your wishlist is empty. Tap the heart on a piece to save it.",
       wishShowing: "Showing your wishlist", wishShowAll: "Showing all pieces",
-      storyTitle: "Small pieces with a Bahraini story",
-      storyP: "Bahrain was the pearl capital of the world. Zynem brings that story into simple, modern jewelry you can wear to class, to work, or to a wedding.",
-      step1t: "Choose", step1: "Add the pieces you love to your bag.",
-      step2t: "Send", step2: "Press \"Order on WhatsApp\". Your order is written for you.",
-      step3t: "Receive", step3: "We confirm, then deliver anywhere in Bahrain.",
-      rights: "© Zynem. Made in Bahrain.",
-      bagTitle: "Your bag", bagEmpty: "Your bag is empty. Add a piece you love.",
-      subtotal: "Subtotal", delivery: "Delivery", free: "Free", total: "Total",
+      designTitle: "Design your own ring", designP: "Pick a cut, a metal and a size. We send you real stone options and a price on WhatsApp.",
+      dNote: "Anything else? (optional)", dNotePh: "Budget, engraving, ring size...", sendDesign: "Send my design on WhatsApp",
+      designMsg: "Hello Zynem, I would like to design a ring:",
+      visitTitle: "Private appointments only",
+      visitP: "Meet our designer, see the stones in person, and take your time. Book a time and we confirm on WhatsApp.",
+      vDate: "Day", vTime: "Time", morning: "Morning", evening: "Evening", vFor: "I am looking for",
+      forEngagement: "An engagement ring", forBridal: "A bridal set", forCustom: "A custom design", forInvestment: "An investment piece", forOther: "Something else",
+      visitError: "Please write your name and choose a day.", bookWa: "Request appointment on WhatsApp",
+      visitMsg: "Hello Zynem, I would like to book a private appointment.",
+      rights: "© Zynem fine jewelry. Bahrain.", crLabel: "CR",
+      bagTitle: "Your selection", bagEmpty: "Nothing here yet. Add a piece you love.",
+      total: "Total", ponNote: "Some pieces are priced on request. We send you the final price on WhatsApp.",
       remove: "Remove", fName: "Your name", fArea: "Area", fAreaPh: "e.g. Riffa, Block 901",
-      fNote: "Note (optional)", fNotePh: "Gift wrap, delivery time...",
-      formError: "Please write your name and area so we can deliver your order.",
-      orderWa: "Order on WhatsApp", payOnline: "Pay by card or BenefitPay (soon)",
-      waHello: "Hello Zynem, I would like to order:", waName: "Name", waArea: "Area", waNote: "Note",
-      opened: "Opening WhatsApp with your order", lang: "عربي"
+      fNote: "Note (optional)", fNotePh: "Ring size, gift wrap, delivery time...",
+      formError: "Please write your name and area.", orderWa: "Send order on WhatsApp", payOnline: "Pay by card or BenefitPay (soon)",
+      waHello: "Hello Zynem, I would like to order:", waName: "Name", waArea: "Area", waNote: "Note", waFor: "Looking for",
+      waTotalKnown: "Total of priced pieces", opened: "Opening WhatsApp", lang: "عربي", wishlist: "Wishlist", bag: "Selection"
     },
     ar: {
-      skip: "انتقل إلى المتجر", navShop: "المتجر", navStory: "قصتنا",
-      heroTitle: "لؤلؤ الخليج، لكل يوم",
-      heroSub: "قطع من الذهب واللؤلؤ، بتصميم بحريني. اختاري ما تحبين واطلبي برسالة واحدة على واتساب.",
-      heroShop: "تسوّقي المجموعة", heroInsta: "تابعينا على إنستغرام",
-      shopTitle: "المجموعة", search: "بحث", searchPh: "ابحثي عن قطعة",
-      empty: "لا توجد قطع تطابق البحث. جربي كلمة أخرى أو اختاري \"الكل\".",
-      all: "الكل", rings: "خواتم", necklaces: "قلائد", earrings: "أقراط", bracelets: "أساور",
-      new: "جديد", best: "الأكثر مبيعاً",
-      add: "أضيفي إلى الحقيبة", added: "تمت الإضافة إلى حقيبتك", choose: "اختاري المقاس", size: "المقاس", qty: "الكمية",
+      skip: "انتقل إلى المجموعة", navShop: "المجموعة", navDesign: "صمّمي خاتمك", navVisit: "المواعيد",
+      heroKicker: "مجوهرات راقية وألماس، البحرين",
+      heroTitle: "ألماس يُصمَّم حول قصتك",
+      heroSub: "خواتم خطوبة، أطقم عرائس، وقطع استثمارية. اختاري من المجموعة، أو صمّمي قطعتك معنا.",
+      heroShop: "شاهدي المجموعة", heroVisit: "احجزي موعداً خاصاً",
+      shopTitle: "المجموعة", search: "بحث", searchPh: "ابحثي بالاسم أو القصة أو المعدن",
+      sampleNote: "قطع تجريبية حالياً. قطع زينم الحقيقية قريباً.",
+      empty: "لا توجد قطع مطابقة. جربي كلمة أخرى، أو اختاري \"الكل\" و\"كل القصّات\".",
+      all: "الكل", engagement: "خطوبة", rings: "خواتم", necklaces: "قلائد", earrings: "أقراط", bracelets: "أساور", sets: "أطقم",
+      allCuts: "كل القصّات",
+      round: "دائري", oval: "بيضاوي", pear: "كمثرى", marquise: "ماركيز", radiant: "راديانت", emerald: "زمرد", princess: "برنسيس", cushion: "كوشن",
+      white: "ذهب أبيض", yellow: "ذهب أصفر", rose: "ذهب وردي",
+      new: "جديد", bridal: "عرائس",
+      ct: "قيراط", cut: "القصّة", carat: "القيراط", color: "اللون", clarity: "النقاء", metal: "المعدن",
+      pon: "السعر عند الطلب", add: "أضيفي إلى اختياراتي", added: "تمت الإضافة إلى اختياراتك", qty: "الكمية",
       wishAdd: "تم الحفظ في المفضلة", wishRemove: "تمت الإزالة من المفضلة",
       wishEmpty: "المفضلة فارغة. اضغطي على القلب لحفظ قطعة.",
       wishShowing: "عرض المفضلة", wishShowAll: "عرض كل القطع",
-      storyTitle: "قطع صغيرة بحكاية بحرينية",
-      storyP: "كانت البحرين عاصمة اللؤلؤ في العالم. زينم تنقل هذه الحكاية إلى مجوهرات بسيطة وعصرية تلبسينها في الجامعة أو العمل أو الأعراس.",
-      step1t: "اختاري", step1: "أضيفي القطع التي تحبينها إلى الحقيبة.",
-      step2t: "أرسلي", step2: "اضغطي \"اطلبي عبر واتساب\". طلبك يُكتب تلقائياً.",
-      step3t: "استلمي", step3: "نؤكد الطلب ثم نوصله لأي مكان في البحرين.",
-      rights: "© زينم. صُنع في البحرين.",
-      bagTitle: "حقيبتك", bagEmpty: "حقيبتك فارغة. أضيفي قطعة تحبينها.",
-      subtotal: "المجموع الفرعي", delivery: "التوصيل", free: "مجاني", total: "المجموع",
+      designTitle: "صمّمي خاتمك بنفسك", designP: "اختاري القصّة والمعدن والحجم. نرسل لك خيارات أحجار حقيقية والسعر على واتساب.",
+      dNote: "إضافات؟ (اختياري)", dNotePh: "الميزانية، نقش، مقاس الخاتم...", sendDesign: "أرسلي تصميمي عبر واتساب",
+      designMsg: "مرحباً زينم، أود تصميم خاتم:",
+      visitTitle: "مواعيد خاصة فقط",
+      visitP: "قابلي مصممتنا، شاهدي الأحجار بنفسك، وخذي وقتك. احجزي موعداً ونؤكده لك على واتساب.",
+      vDate: "اليوم", vTime: "الوقت", morning: "صباحاً", evening: "مساءً", vFor: "أبحث عن",
+      forEngagement: "خاتم خطوبة", forBridal: "طقم عروس", forCustom: "تصميم خاص", forInvestment: "قطعة استثمارية", forOther: "شيء آخر",
+      visitError: "اكتبي اسمك واختاري اليوم.", bookWa: "اطلبي موعداً عبر واتساب",
+      visitMsg: "مرحباً زينم، أود حجز موعد خاص.",
+      rights: "© زينم للمجوهرات الراقية. البحرين.", crLabel: "س.ت",
+      bagTitle: "اختياراتك", bagEmpty: "لا يوجد شيء بعد. أضيفي قطعة تحبينها.",
+      total: "المجموع", ponNote: "بعض القطع سعرها عند الطلب. نرسل لك السعر النهائي على واتساب.",
       remove: "إزالة", fName: "الاسم", fArea: "المنطقة", fAreaPh: "مثال: الرفاع، مجمع 901",
-      fNote: "ملاحظة (اختياري)", fNotePh: "تغليف هدية، وقت التوصيل...",
-      formError: "اكتبي اسمك ومنطقتك لنتمكن من توصيل طلبك.",
-      orderWa: "اطلبي عبر واتساب", payOnline: "الدفع بالبطاقة أو بنفت باي (قريباً)",
-      waHello: "مرحباً زينم، أود طلب:", waName: "الاسم", waArea: "المنطقة", waNote: "ملاحظة",
-      opened: "جارٍ فتح واتساب بطلبك", lang: "EN"
+      fNote: "ملاحظة (اختياري)", fNotePh: "مقاس الخاتم، تغليف هدية، وقت التوصيل...",
+      formError: "اكتبي اسمك ومنطقتك.", orderWa: "أرسلي الطلب عبر واتساب", payOnline: "الدفع بالبطاقة أو بنفت باي (قريباً)",
+      waHello: "مرحباً زينم، أود طلب:", waName: "الاسم", waArea: "المنطقة", waNote: "ملاحظة", waFor: "أبحث عن",
+      waTotalKnown: "مجموع القطع المسعّرة", opened: "جارٍ فتح واتساب", lang: "EN", wishlist: "المفضلة", bag: "اختياراتي"
     }
   };
-  
-  const CATS = ["all", "rings", "necklaces", "earrings", "bracelets"];
-  const $ = (s, el = document) => el.querySelector(s);
 
-  // Safe storage (some browsers block it)
+  const CATS = ["all", "engagement", "rings", "necklaces", "earrings", "bracelets", "sets"];
+  const SHAPES = ["round", "oval", "pear", "marquise", "radiant", "emerald", "princess", "cushion"];
+  const METALS = {
+    white: ["#F6F8FA", "#C5CBD1", "#868D95"],
+    yellow: ["#F7E1A1", "#D4AA52", "#9A7226"],
+    rose: ["#F6D2C3", "#D69B86", "#A06654"]
+  };
+  const CARATS = ["0.5", "1", "1.5", "2", "3+"];
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const store = {
     get(k, d) { try { const v = localStorage.getItem("zynem_" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
-    set(k, v) { try { localStorage.setItem("zynem_" + k, JSON.stringify(v)); } catch (e) { /* ignore */ } }
+    set(k, v) { try { localStorage.setItem("zynem_" + k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } }
   };
 
   const state = {
     lang: store.get("lang", CONFIG.defaultLanguage || "ar"),
-    cat: "all",
-    query: "",
-    onlyWish: false,
-    cart: store.get("cart", []),          // [{id, size, qty}]
-    wish: store.get("wish", [])           // [id]
+    cat: "all", shape: null, query: "", onlyWish: false,
+    cart: store.get("cart", []).filter(l => PRODUCTS.some(p => p.id === l.id)),
+    wish: store.get("wish", []).filter(id => PRODUCTS.some(p => p.id === id)),
+    design: { shape: "oval", metal: "white", carat: "1" }
   };
-  // drop cart lines for products that no longer exist
-  state.cart = state.cart.filter(l => PRODUCTS.some(p => p.id === l.id));
 
   const t = k => (TEXT[state.lang] && TEXT[state.lang][k]) || TEXT.en[k] || k;
   const product = id => PRODUCTS.find(p => p.id === id);
   const money = n => {
-    const v = Number(n).toFixed(3);
+    const v = Number(n).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 3 });
     return state.lang === "ar" ? v + " " + CONFIG.currency.ar : CONFIG.currency.en + " " + v;
   };
+  const priceText = p => p.price == null ? t("pon") : money(p.price);
+  const specLine = p => [p.carat ? `${p.carat} ${t("ct")}` : "", t(p.shape), [p.color, p.clarity].filter(Boolean).join(" "), t(p.metal)]
+    .filter(Boolean).join(" · ");
 
-  /* ---------- Drawings used until real photos are added ---------- */
+  /* ---------- Diamond drawings (used until real photos are added) ---------- */
+  function stonePath(shape, s) {
+    const r = n => +(n * s).toFixed(1);
+    switch (shape) {
+      case "oval": return `M0 ${r(-1)} A${r(.7)} ${r(1)} 0 1 1 0 ${r(1)} A${r(.7)} ${r(1)} 0 1 1 0 ${r(-1)}Z`;
+      case "pear": return `M0 ${r(-1)} C${r(.32)} ${r(-.55)} ${r(.72)} ${r(-.05)} ${r(.72)} ${r(.32)} A${r(.72)} ${r(.68)} 0 0 1 ${r(-.72)} ${r(.32)} C${r(-.72)} ${r(-.05)} ${r(-.32)} ${r(-.55)} 0 ${r(-1)}Z`;
+      case "marquise": return `M0 ${r(-1)} Q${r(.95)} 0 0 ${r(1)} Q${r(-.95)} 0 0 ${r(-1)}Z`;
+      case "radiant": return `M${r(-.5)} ${r(-1)}H${r(.5)}L${r(.72)} ${r(-.78)}V${r(.78)}L${r(.5)} ${r(1)}H${r(-.5)}L${r(-.72)} ${r(.78)}V${r(-.78)}Z`;
+      case "emerald": return `M${r(-.42)} ${r(-1)}H${r(.42)}L${r(.66)} ${r(-.76)}V${r(.76)}L${r(.42)} ${r(1)}H${r(-.42)}L${r(-.66)} ${r(.76)}V${r(-.76)}Z`;
+      case "princess": return `M${r(-.85)} ${r(-.85)}H${r(.85)}V${r(.85)}H${r(-.85)}Z`;
+      case "cushion": return `M${r(-.5)} ${r(-.9)}H${r(.5)}Q${r(.9)} ${r(-.9)} ${r(.9)} ${r(-.5)}V${r(.5)}Q${r(.9)} ${r(.9)} ${r(.5)} ${r(.9)}H${r(-.5)}Q${r(-.9)} ${r(.9)} ${r(-.9)} ${r(.5)}V${r(-.5)}Q${r(-.9)} ${r(-.9)} ${r(-.5)} ${r(-.9)}Z`;
+      default: return `M0 ${r(-1)} A${r(1)} ${r(1)} 0 1 1 0 ${r(1)} A${r(1)} ${r(1)} 0 1 1 0 ${r(-1)}Z`;
+    }
+  }
   let gid = 0;
-  function art(category) {
-    const i = ++gid;
-    const defs = `<defs>
-      <linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D58C"/><stop offset=".5" stop-color="#C99A3E"/><stop offset="1" stop-color="#8F6A1E"/></linearGradient>
-      <radialGradient id="p${i}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#EFE7EF"/><stop offset=".8" stop-color="#C9B9C8"/><stop offset="1" stop-color="#9C8EA2"/></radialGradient>
+  function stone(shape, x, y, s, id) {
+    const d = stonePath(shape, s), c = `c${id}_${++gid}`;
+    let lines = "";
+    for (let k = 0; k < 8; k++) {
+      const a = k * Math.PI / 4 + Math.PI / 8;
+      lines += `<line x1="0" y1="0" x2="${(Math.cos(a) * s * 1.6).toFixed(1)}" y2="${(Math.sin(a) * s * 1.6).toFixed(1)}"/>`;
+    }
+    const step = shape === "emerald" ? `<path d="${stonePath("emerald", s * .72)}" fill="none"/>` : "";
+    return `<g transform="translate(${x} ${y})">
+      <clipPath id="${c}"><path d="${d}"/></clipPath>
+      <path d="${d}" fill="url(#st${id})"/>
+      <g clip-path="url(#${c})" stroke="#fff" stroke-opacity=".7" stroke-width="${Math.max(.6, s / 40).toFixed(2)}" fill="none">
+        ${lines}<path d="${stonePath(shape, s * .5)}" fill="rgba(255,255,255,.35)"/>${step}
+        <path d="${stonePath(shape, s * .5)}" transform="translate(${-s * .15} ${-s * .2}) scale(.35)" fill="rgba(180,225,255,.55)" stroke="none"/>
+      </g>
+      <path d="${d}" fill="none" stroke="#7F949F" stroke-width="${Math.max(.6, s / 30).toFixed(2)}"/>
+    </g>`;
+  }
+  function defs(id, metal) {
+    const m = METALS[metal] || METALS.white;
+    return `<defs>
+      <radialGradient id="st${id}" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#EAF2F6"/><stop offset=".8" stop-color="#B9CAD3"/><stop offset="1" stop-color="#8FA4B0"/></radialGradient>
+      <linearGradient id="mt${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${m[0]}"/><stop offset=".5" stop-color="${m[1]}"/><stop offset="1" stop-color="${m[2]}"/></linearGradient>
     </defs>`;
-    const pearl = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#p${i})"/><ellipse cx="${x - r * .32}" cy="${y - r * .38}" rx="${r * .28}" ry="${r * .18}" fill="#fff" opacity=".85"/>`;
+  }
+  function art(p) {
+    const id = ++gid, M = `url(#mt${id})`, sh = p.shape || "round";
     let body = "";
-    if (category === "rings") {
-      body = `<ellipse cx="200" cy="300" rx="92" ry="98" fill="none" stroke="url(#g${i})" stroke-width="16"/>
-        <ellipse cx="200" cy="300" rx="92" ry="98" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" transform="translate(-5 -5)"/>
-        <path d="M168 212 q32 -26 64 0" fill="none" stroke="url(#g${i})" stroke-width="8"/>` + pearl(200, 182, 44);
-    } else if (category === "necklaces") {
+    if (p.category === "engagement" || p.category === "rings" || !p.category) {
+      const tall = ["pear", "marquise", "oval", "emerald", "radiant"].includes(sh);
+      const sz = 52 + Math.min(3, parseFloat(p.carat) || 1) * 8;
+      body = `<ellipse cx="200" cy="335" rx="96" ry="102" fill="none" stroke="${M}" stroke-width="15"/>
+        <ellipse cx="200" cy="335" rx="96" ry="102" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" transform="translate(-4 -5)"/>
+        <path d="M150 248 Q200 ${tall ? 222 : 228} 250 248" fill="none" stroke="${M}" stroke-width="10"/>
+        <path d="M172 ${tall ? 200 : 215} L180 240 M228 ${tall ? 200 : 215} L220 240" stroke="${M}" stroke-width="6" stroke-linecap="round"/>`
+        + stone(sh, 200, tall ? 190 - sz * .35 : 198 - sz * .15, sz, id);
+    } else if (p.category === "necklaces" || p.category === "sets") {
       let dots = "";
-      for (let k = 0; k <= 26; k++) { const a = Math.PI * (0.08 + 0.84 * k / 26); dots += `<circle cx="${200 - 150 * Math.cos(a)}" cy="${110 + 190 * Math.sin(a)}" r="4" fill="url(#g${i})"/>`; }
-      body = dots + pearl(200, 320, 30) + pearl(152, 300, 20) + pearl(248, 300, 20);
-    } else if (category === "earrings") {
-      body = [140, 260].map(x => `<path d="M${x} 120 q-22 0 -22 26 q0 22 22 30 v40" fill="none" stroke="url(#g${i})" stroke-width="7" stroke-linecap="round"/>
-        <circle cx="${x}" cy="222" r="9" fill="url(#g${i})"/>` + pearl(x, 290, 40)).join("");
+      for (let k = 0; k <= 30; k++) { const a = Math.PI * (.06 + .88 * k / 30); dots += `<circle cx="${(200 - 165 * Math.cos(a)).toFixed(1)}" cy="${(70 + 175 * Math.sin(a)).toFixed(1)}" r="3.2" fill="${M}"/>`; }
+      const small = p.category === "sets";
+      body = dots + `<circle cx="200" cy="252" r="8" fill="none" stroke="${M}" stroke-width="4"/>` + stone(sh, 200, small ? 300 : 315, small ? 42 : 52, id);
+      if (small) body += stone("round", 120, 430, 22, id) + stone("round", 280, 430, 22, id);
+    } else if (p.category === "earrings") {
+      body = [135, 265].map(x => `<circle cx="${x}" cy="250" r="${54}" fill="none" stroke="${M}" stroke-width="5"/>` + stone(sh, x, 250, 44, id)).join("");
     } else {
       let beads = "";
-      for (let k = 0; k < 16; k++) {
-        const a = 2 * Math.PI * k / 16, x = 200 + 130 * Math.cos(a), y = 270 + 72 * Math.sin(a);
-        beads += k % 2 ? `<circle cx="${x}" cy="${y}" r="9" fill="url(#g${i})"/>` : pearl(x, y, 20);
+      for (let k = 0; k < 22; k++) {
+        const a = 2 * Math.PI * k / 22, x = 200 + 140 * Math.cos(a), y = 260 + 82 * Math.sin(a);
+        beads += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15" fill="${M}"/>` + stone("round", x.toFixed(1), y.toFixed(1), 11, id);
       }
       body = beads;
     }
-    return `<svg viewBox="0 0 400 500" role="img" aria-hidden="true">${defs}${body}</svg>`;
+    return `<svg viewBox="0 0 400 500" aria-hidden="true">${defs(id, p.metal)}${body}</svg>`;
   }
-  const media = p => p.image
-    ? `<img src="${p.image}" alt="${p.name[state.lang]}" loading="lazy">`
-    : art(p.category);
+  const media = p => p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name[state.lang])}" loading="lazy">` : art(p);
+  const shapeIcon = sh => `<svg viewBox="-30 -30 60 60" aria-hidden="true"><path d="${stonePath(sh, 24)}" fill="none" stroke="currentColor" stroke-width="2"/><path d="${stonePath(sh, 12)}" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>`;
+
+  /* ---------- Hero diamond that catches the light ---------- */
+  function buildGem() {
+    const svg = $("#gem"); if (!svg) return;
+    const T = [], G = [], B = [], H = [], C = [300, 482];
+    for (let i = 0; i <= 4; i++) T.push([190 + i * 55, 118]);
+    for (let k = 0; k <= 8; k++) { const x = 70 + k * 57.5; G.push([x, 205]); B.push([x, 217]); }
+    for (let k = 0; k < 8; k++) { const xm = (B[k][0] + B[k + 1][0]) / 2; H.push([300 + (xm - 300) * .62, 315]); }
+    const faces = [];
+    const add = (pts, zone) => faces.push({ pts, zone, cx: pts.reduce((s, p) => s + p[0], 0) / pts.length });
+    add(T, "table");
+    for (let i = 0; i < 4; i++) add([T[i], T[i + 1], G[2 * i + 1]], "crown");
+    for (let k = 0; k < 8; k++) add([G[k], G[k + 1], T[Math.floor((k + 1) / 2)]], "crown");
+    for (let k = 0; k < 8; k++) add([G[k], G[k + 1], B[k + 1], B[k]], "girdle");
+    for (let k = 0; k < 8; k++) { add([B[k], B[k + 1], H[k]], "pav"); add([B[k], H[k], C], "pav"); add([B[k + 1], H[k], C], "pav"); }
+    const tablePoly = `<polygon points="190,118 410,118 398,108 202,108"/>`;
+    svg.innerHTML = `<g stroke="rgba(255,255,255,.45)" stroke-width="1" stroke-linejoin="round">${tablePoly}${faces.map((f, i) =>
+      `<polygon data-i="${i}" points="${f.pts.map(p => p.join(",")).join(" ")}"/>`).join("")}</g>
+      ${[[150, 150], [455, 175], [300, 95], [235, 360], [380, 300]].map(([x, y], i) =>
+        `<path class="spark" data-s="${i}" d="M${x} ${y - 22}L${x + 4} ${y - 4}L${x + 22} ${y}L${x + 4} ${y + 4}L${x} ${y + 22}L${x - 4} ${y + 4}L${x - 22} ${y}L${x - 4} ${y - 4}Z" fill="#fff" opacity="0"/>`).join("")}`;
+    const polys = [...svg.querySelectorAll("polygon[data-i]")], sparks = [...svg.querySelectorAll(".spark")];
+    svg.querySelector("polygon:not([data-i])").setAttribute("fill", "rgba(235,245,250,.9)");
+    function light(lx, ly) {
+      polys.forEach((el, i) => {
+        const f = faces[i], nx = (f.cx - 300) / 230, seed = ((i * 73) % 17) / 17;
+        const v = Math.cos((nx * 1.7 - lx * 1.5) * Math.PI + seed * 2.4 + ly * .8);
+        let b = .5 + .5 * v;
+        if (f.zone === "pav") b *= .82; if (f.zone === "table") b = .75 + .25 * b; if (f.zone === "girdle") b = .55 + .3 * b;
+        let fill;
+        if (b > .8 && i % 4 === 0) fill = `hsl(${Math.round((i * 47 + lx * 160 + 720) % 360)} 80% ${74 + b * 10}%)`;
+        else fill = `hsl(${f.zone === "pav" ? 178 : 200} ${f.zone === "pav" ? 22 : 30}% ${Math.round(34 + b * 62)}%)`;
+        el.setAttribute("fill", fill);
+      });
+      sparks.forEach((el, i) => { el.setAttribute("opacity", Math.max(0, Math.cos(lx * 4 + i * 1.3 + ly)) > .85 ? ".95" : "0"); });
+    }
+    light(.25, 0);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let last = 0, frame = 0;
+    const stage = $("#gemStage"), hero = $("#hero");
+    hero.addEventListener("pointermove", e => {
+      last = Date.now();
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const r = stage.getBoundingClientRect();
+        const lx = Math.max(-1, Math.min(1, (e.clientX - r.left - r.width / 2) / (r.width / 1.4)));
+        const ly = Math.max(-1, Math.min(1, (e.clientY - r.top - r.height / 2) / (r.height / 1.4)));
+        light(lx, ly);
+      });
+    });
+    // When nobody moves the pointer, light sweeps slowly across the stone
+    setInterval(() => {
+      if (document.hidden || Date.now() - last < 2500) return;
+      const tm = Date.now() / 2400; light(Math.sin(tm) * .9, Math.cos(tm * .7) * .3);
+    }, 140);
+  }
 
   /* ---------- Language ---------- */
   function applyLang() {
     const html = document.documentElement;
-    html.lang = state.lang;
-    html.dir = state.lang === "ar" ? "rtl" : "ltr";
+    html.lang = state.lang; html.dir = state.lang === "ar" ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
     $("#langBtn").textContent = t("lang");
     $("#langBtn").setAttribute("aria-label", state.lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
-    renderFilters(); renderGrid(); renderBag();
+    $("#wishBtn").setAttribute("aria-label", t("wishlist")); $("#cartBtn").setAttribute("aria-label", t("bag"));
+    $("#crLine").textContent = CONFIG.cr ? `${t("crLabel")} ${CONFIG.cr}` : "";
+    renderFilters(); renderGrid(); renderBag(); renderDesign();
   }
 
-  /* ---------- Shop ---------- */
+  /* ---------- Collection ---------- */
   function renderFilters() {
     $("#filters").innerHTML = CATS.map(c =>
       `<button class="chip" role="tab" type="button" data-cat="${c}" aria-selected="${state.cat === c}">${t(c)}</button>`).join("");
+    $("#shapes").innerHTML = `<button class="shape" type="button" data-shape="" aria-pressed="${!state.shape}">${shapeIcon("round").replace('stroke-width="2"', 'stroke-width="2" stroke-dasharray="3 4"')}${t("allCuts")}</button>` +
+      SHAPES.map(s => `<button class="shape" type="button" data-shape="${s}" aria-pressed="${state.shape === s}">${shapeIcon(s)}${t(s)}</button>`).join("");
   }
   function visible() {
     const q = state.query.trim().toLowerCase();
     return PRODUCTS.filter(p =>
       (state.cat === "all" || p.category === state.cat) &&
+      (!state.shape || p.shape === state.shape) &&
       (!state.onlyWish || state.wish.includes(p.id)) &&
-      (!q || [p.name.en, p.name.ar, p.material.en, p.material.ar, t(p.category)].join(" ").toLowerCase().includes(q)));
+      (!q || [p.name.en, p.name.ar, TEXT.en[p.shape], TEXT.ar[p.shape], TEXT.en[p.metal], TEXT.ar[p.metal], TEXT.en[p.category], TEXT.ar[p.category], p.color, p.clarity]
+        .join(" ").toLowerCase().includes(q)));
   }
   const heartSvg = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>`;
   function renderGrid() {
     const list = visible();
+    $("#sampleNote").hidden = !CONFIG.showSampleNote;
     $("#grid").innerHTML = list.map(p => `
       <article class="item">
         <div class="item-frame">
-          <button class="item-media" type="button" data-open="${p.id}" aria-label="${p.name[state.lang]}">${media(p)}</button>
-          ${p.tag ? `<span class="tag ${p.tag}">${t(p.tag)}</span>` : ""}
-          <button class="heart" type="button" data-wish="${p.id}" aria-pressed="${state.wish.includes(p.id)}" aria-label="Wishlist">${heartSvg}</button>
+          <button class="item-media" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.name[state.lang])}">${media(p)}</button>
+          ${p.tag ? `<span class="tag ${esc(p.tag)}">${t(p.tag)}</span>` : ""}
+          <button class="heart" type="button" data-wish="${esc(p.id)}" aria-pressed="${state.wish.includes(p.id)}" aria-label="${t("wishlist")}">${heartSvg}</button>
         </div>
-        <div class="item-info">
-          <div><h3 class="item-name">${p.name[state.lang]}</h3><p class="item-mat">${p.material[state.lang]}</p></div>
-          <span class="price">${money(p.price)}</span>
-        </div>
-        <button class="add" type="button" data-add="${p.id}">${t("add")}</button>
+        <h3 class="item-name">${esc(p.name[state.lang])}</h3>
+        <p class="specs">${esc(specLine(p))}</p>
+        <span class="price ${p.price == null ? "pon" : ""}">${priceText(p)}</span>
+        <button class="add" type="button" data-add="${esc(p.id)}">${t("add")}</button>
       </article>`).join("");
     const empty = $("#emptyMsg");
     empty.hidden = list.length > 0;
-    if (state.onlyWish && !state.wish.length) empty.textContent = t("wishEmpty");
-    else empty.textContent = t("empty");
+    empty.textContent = state.onlyWish && !state.wish.length ? t("wishEmpty") : t("empty");
   }
 
   /* ---------- Product window ---------- */
@@ -174,68 +296,56 @@
   function openProduct(id) {
     const p = product(id); if (!p) return;
     pdQty = 1;
-    const sizes = p.sizes.length ? `<fieldset class="sizes"><legend>${t("choose")}</legend>${p.sizes.map((s, n) =>
-      `<label><input type="radio" name="size" value="${s}" ${n === 0 ? "checked" : ""}><span>${s}</span></label>`).join("")}</fieldset>` : "";
+    const rows = [["cut", t(p.shape)], ["carat", p.carat ? `${p.carat} ${t("ct")}` : ""], ["color", p.color], ["clarity", p.clarity], ["metal", t(p.metal)]]
+      .filter(r => r[1]).map(r => `<tr><th>${t(r[0])}</th><td>${esc(r[1])}</td></tr>`).join("");
     $("#pdBody").innerHTML = `
       <div class="pd-media">${media(p)}</div>
       <div class="pd-info">
-        <h3>${p.name[state.lang]}</h3>
-        <span class="price">${money(p.price)}</span>
-        <p class="item-mat">${p.material[state.lang]}</p>
-        ${sizes}
-        <div><div class="qty" aria-label="${t("qty")}"><button type="button" data-pdq="-1" aria-label="-">−</button><output id="pdQty">1</output><button type="button" data-pdq="1" aria-label="+">+</button></div></div>
-        <button class="btn btn-gold" type="button" id="pdAdd">${t("add")}</button>
+        <h3>${esc(p.name[state.lang])}</h3>
+        <span class="price ${p.price == null ? "pon" : ""}">${priceText(p)}</span>
+        <table class="spec-table"><tbody>${rows}</tbody></table>
+        <div><div class="qty" role="group" aria-label="${t("qty")}"><button type="button" data-pdq="-1" aria-label="-">−</button><output id="pdQty">1</output><button type="button" data-pdq="1" aria-label="+">+</button></div></div>
+        <button class="btn btn-wa" type="button" id="pdAdd">${t("add")}</button>
       </div>`;
-    $("#pdAdd").onclick = () => {
-      const sel = $("#pdBody input[name=size]:checked");
-      addToCart(p.id, sel ? sel.value : "", pdQty);
-      $("#productDialog").close();
-    };
+    $("#pdAdd").onclick = () => { addToCart(p.id, pdQty); $("#productDialog").close(); };
     const d = $("#productDialog");
     if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", "");
   }
 
-  /* ---------- Cart ---------- */
+  /* ---------- Selection (cart) ---------- */
   function save() { store.set("cart", state.cart); store.set("wish", state.wish); }
   function bump(el) { el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump"); }
-  function addToCart(id, size, qty = 1) {
-    const p = product(id);
-    if (!size && p.sizes.length) size = p.sizes[0];
-    const line = state.cart.find(l => l.id === id && l.size === size);
-    if (line) line.qty += qty; else state.cart.push({ id, size, qty });
+  function addToCart(id, qty = 1) {
+    const line = state.cart.find(l => l.id === id);
+    if (line) line.qty += qty; else state.cart.push({ id, qty });
     save(); renderBag(); bump($("#cartCount")); toast(t("added"));
   }
   function totals() {
-    const sub = state.cart.reduce((s, l) => s + product(l.id).price * l.qty, 0);
-    const fee = sub === 0 || (CONFIG.freeDeliveryFrom && sub >= CONFIG.freeDeliveryFrom) ? 0 : CONFIG.deliveryFee;
-    return { sub, fee, total: sub + fee };
+    let known = 0, pon = false;
+    state.cart.forEach(l => { const p = product(l.id); if (p.price == null) pon = true; else known += p.price * l.qty; });
+    return { known, pon };
   }
   function renderBag() {
     const count = state.cart.reduce((s, l) => s + l.qty, 0);
     const cc = $("#cartCount"); cc.textContent = count; cc.dataset.zero = count === 0;
     const wc = $("#wishCount"); wc.textContent = state.wish.length; wc.dataset.zero = state.wish.length === 0;
-    if (!state.cart.length) {
-      $("#bagItems").innerHTML = `<p class="bag-empty">${t("bagEmpty")}</p>`;
-      $("#bagFoot").hidden = true; return;
-    }
+    if (!state.cart.length) { $("#bagItems").innerHTML = `<p class="bag-empty">${t("bagEmpty")}</p>`; $("#bagFoot").hidden = true; return; }
     $("#bagFoot").hidden = false;
     $("#bagItems").innerHTML = state.cart.map((l, n) => {
       const p = product(l.id);
       return `<div class="line">
         <div class="line-media">${media(p)}</div>
         <div>
-          <p class="line-name">${p.name[state.lang]}</p>
-          ${l.size ? `<p class="line-meta">${t("size")}: ${l.size}</p>` : ""}
-          <div class="qty"><button type="button" data-q="${n}" data-d="-1" aria-label="-">−</button><output>${l.qty}</output><button type="button" data-q="${n}" data-d="1" aria-label="+">+</button></div>
+          <p class="line-name">${esc(p.name[state.lang])}</p>
+          <p class="specs">${esc(specLine(p))}</p>
+          <div class="qty" role="group" aria-label="${t("qty")}"><button type="button" data-q="${n}" data-d="-1" aria-label="-">−</button><output>${l.qty}</output><button type="button" data-q="${n}" data-d="1" aria-label="+">+</button></div>
         </div>
-        <div><p class="line-price">${money(p.price * l.qty)}</p><button class="remove" type="button" data-rm="${n}">${t("remove")}</button></div>
+        <div><p class="line-price">${p.price == null ? t("pon") : money(p.price * l.qty)}</p><button class="remove" type="button" data-rm="${n}">${t("remove")}</button></div>
       </div>`;
     }).join("");
-    const { sub, fee, total } = totals();
-    $("#subtotal").textContent = money(sub);
-    $("#deliveryFee").textContent = fee === 0 ? t("free") : money(fee);
-    $("#total").textContent = money(total);
-    $("#payOnline").hidden = false;
+    const { known, pon } = totals();
+    $("#total").textContent = known > 0 ? money(known) + (pon ? " +" : "") : t("pon");
+    $("#ponNote").hidden = !pon;
     $("#payOnline").disabled = !CONFIG.onlinePayment;
   }
   function openBag() {
@@ -245,28 +355,50 @@
   }
   function closeBag() {
     $("#bag").classList.remove("open"); $("#bag").setAttribute("aria-hidden", "true");
-    $("#scrim").hidden = true; document.body.style.overflow = "";
-    $("#cartBtn").focus();
+    $("#scrim").hidden = true; document.body.style.overflow = ""; $("#cartBtn").focus();
   }
 
-  /* ---------- WhatsApp order ---------- */
-  function buildMessage(form) {
+  /* ---------- Design your own ---------- */
+  function renderDesign() {
+    const d = state.design;
+    $("#dShape").innerHTML = `<legend>${t("cut")}</legend>` + SHAPES.map(s =>
+      `<button class="chip" type="button" data-dshape="${s}" aria-pressed="${d.shape === s}">${shapeIcon(s)}${t(s)}</button>`).join("");
+    $("#dMetal").innerHTML = `<legend>${t("metal")}</legend>` + Object.keys(METALS).map(m =>
+      `<button class="chip" type="button" data-dmetal="${m}" aria-pressed="${d.metal === m}"><span class="metal-dot" style="background:linear-gradient(135deg,${METALS[m][0]},${METALS[m][2]})"></span>${t(m)}</button>`).join("");
+    $("#dCarat").innerHTML = `<legend>${t("carat")}</legend>` + CARATS.map(c =>
+      `<button class="chip" type="button" data-dcarat="${c}" aria-pressed="${d.carat === c}">${c} ${t("ct")}</button>`).join("");
+    $("#designArt").innerHTML = art({ category: "engagement", shape: d.shape, metal: d.metal, carat: d.carat });
+    $("#designSummary").textContent = `${t(d.shape)} · ${d.carat} ${t("ct")} · ${t(d.metal)}`;
+  }
+
+  /* ---------- WhatsApp ---------- */
+  function waLink(text) { return `https://wa.me/${CONFIG.whatsappNumber}` + (text ? `?text=${encodeURIComponent(text)}` : ""); }
+  function openWa(text) {
+    const url = waLink(text);
+    window.__lastWaUrl = url; // used by tests
+    toast(t("opened"));
+    const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  function orderMessage(f) {
     const lines = state.cart.map((l, n) => {
       const p = product(l.id);
-      return `${n + 1}. ${p.name[state.lang]}${l.size ? ` (${t("size")} ${l.size})` : ""} × ${l.qty} = ${money(p.price * l.qty)}`;
+      return `${n + 1}. ${p.name[state.lang]} (${specLine(p)}) × ${l.qty} = ${p.price == null ? t("pon") : money(p.price * l.qty)}`;
     });
-    const { sub, fee, total } = totals();
-    const out = [t("waHello"), "", ...lines, "",
-      `${t("subtotal")}: ${money(sub)}`,
-      `${t("delivery")}: ${fee === 0 ? t("free") : money(fee)}`,
-      `${t("total")}: ${money(total)}`, "",
-      `${t("waName")}: ${form.name.value.trim()}`,
-      `${t("waArea")}: ${form.area.value.trim()}`];
-    if (form.note.value.trim()) out.push(`${t("waNote")}: ${form.note.value.trim()}`);
+    const { known, pon } = totals();
+    const out = [t("waHello"), "", ...lines, ""];
+    if (known > 0) out.push(`${pon ? t("waTotalKnown") : t("total")}: ${money(known)}`);
+    if (pon) out.push(t("ponNote"));
+    out.push("", `${t("waName")}: ${f.name.value.trim()}`, `${t("waArea")}: ${f.area.value.trim()}`);
+    if (f.note.value.trim()) out.push(`${t("waNote")}: ${f.note.value.trim()}`);
     return out.join("\n");
   }
-  function waLink(text) {
-    return `https://wa.me/${CONFIG.whatsappNumber}` + (text ? `?text=${encodeURIComponent(text)}` : "");
+  function checkFields(fields, errEl) {
+    const bad = fields.filter(el => !el.value.trim());
+    fields.forEach(el => el.setAttribute("aria-invalid", bad.includes(el)));
+    errEl.hidden = bad.length === 0;
+    if (bad.length) bad[0].focus();
+    return bad.length === 0;
   }
 
   /* ---------- Toast ---------- */
@@ -276,52 +408,31 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
   }
 
-  /* ---------- The pearl follows the pointer ---------- */
-  function pearl() {
-    const stage = $("#pearlStage");
-    if (!stage || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const hero = $("#hero");
-    const move = (x, y) => {
-      const r = stage.getBoundingClientRect();
-      const px = Math.max(-1, Math.min(1, (x - (r.left + r.width / 2)) / (r.width / 1.2)));
-      const py = Math.max(-1, Math.min(1, (y - (r.top + r.height / 2)) / (r.height / 1.2)));
-      stage.style.setProperty("--ry", (px * 16) + "deg");
-      stage.style.setProperty("--rx", (-py * 16) + "deg");
-      stage.style.setProperty("--mx", (35 + px * 22) + "%");
-      stage.style.setProperty("--my", (30 + py * 22) + "%");
-    };
-    hero.addEventListener("pointermove", e => move(e.clientX, e.clientY));
-    hero.addEventListener("pointerleave", () => {
-      ["--rx", "--ry"].forEach(v => stage.style.setProperty(v, "0deg"));
-      stage.style.setProperty("--mx", "35%"); stage.style.setProperty("--my", "30%");
-    });
-  }
-
   /* ---------- Events ---------- */
   document.addEventListener("click", e => {
-    const el = e.target.closest("button, a"); if (!el) return;
-    if (el.dataset.cat) { state.cat = el.dataset.cat; renderFilters(); renderGrid(); }
-    else if (el.dataset.open) openProduct(el.dataset.open);
-    else if (el.dataset.add) {
-      const p = product(el.dataset.add);
-      if (p.sizes.length) openProduct(p.id); else addToCart(p.id, "", 1);
-    }
-    else if (el.dataset.wish) {
-      const id = el.dataset.wish, has = state.wish.includes(id);
+    const el = e.target.closest("button"); if (!el) return;
+    const ds = el.dataset;
+    if (ds.cat) { state.cat = ds.cat; renderFilters(); renderGrid(); }
+    else if (ds.shape !== undefined) { state.shape = ds.shape || null; renderFilters(); renderGrid(); }
+    else if (ds.open) openProduct(ds.open);
+    else if (ds.add) addToCart(ds.add, 1);
+    else if (ds.wish) {
+      const id = ds.wish, has = state.wish.includes(id);
       state.wish = has ? state.wish.filter(w => w !== id) : [...state.wish, id];
       save(); el.setAttribute("aria-pressed", !has); renderBag(); bump($("#wishCount"));
       toast(t(has ? "wishRemove" : "wishAdd"));
       if (state.onlyWish) renderGrid();
     }
-    else if (el.dataset.pdq) {
-      pdQty = Math.max(1, pdQty + Number(el.dataset.pdq)); $("#pdQty").textContent = pdQty;
-    }
-    else if (el.dataset.q !== undefined) {
-      const l = state.cart[el.dataset.q]; l.qty += Number(el.dataset.d);
-      if (l.qty < 1) state.cart.splice(el.dataset.q, 1);
+    else if (ds.pdq) { pdQty = Math.max(1, pdQty + Number(ds.pdq)); $("#pdQty").textContent = pdQty; }
+    else if (ds.q !== undefined) {
+      const l = state.cart[ds.q]; l.qty += Number(ds.d);
+      if (l.qty < 1) state.cart.splice(ds.q, 1);
       save(); renderBag();
     }
-    else if (el.dataset.rm !== undefined) { state.cart.splice(el.dataset.rm, 1); save(); renderBag(); }
+    else if (ds.rm !== undefined) { state.cart.splice(ds.rm, 1); save(); renderBag(); }
+    else if (ds.dshape) { state.design.shape = ds.dshape; renderDesign(); }
+    else if (ds.dmetal) { state.design.metal = ds.dmetal; renderDesign(); }
+    else if (ds.dcarat) { state.design.carat = ds.dcarat; renderDesign(); }
     else if (el.hasAttribute("data-close")) $("#productDialog").close();
   });
   $("#productDialog").addEventListener("click", e => { if (e.target.id === "productDialog") e.target.close(); });
@@ -330,33 +441,35 @@
   $("#scrim").addEventListener("click", closeBag);
   document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#bag").classList.contains("open")) closeBag(); });
   $("#wishBtn").addEventListener("click", () => {
-    state.onlyWish = !state.onlyWish;
-    renderGrid(); toast(t(state.onlyWish ? "wishShowing" : "wishShowAll"));
-    $("#shop").scrollIntoView();
+    state.onlyWish = !state.onlyWish; renderGrid();
+    toast(t(state.onlyWish ? "wishShowing" : "wishShowAll")); $("#shop").scrollIntoView();
   });
-  $("#langBtn").addEventListener("click", () => {
-    state.lang = state.lang === "ar" ? "en" : "ar"; store.set("lang", state.lang); applyLang();
-  });
+  $("#langBtn").addEventListener("click", () => { state.lang = state.lang === "ar" ? "en" : "ar"; store.set("lang", state.lang); applyLang(); });
   $("#searchInput").addEventListener("input", e => { state.query = e.target.value; renderGrid(); });
   $("#orderForm").addEventListener("submit", e => {
-    e.preventDefault();
-    const f = e.target;
-    const bad = ["name", "area"].filter(n => !f[n].value.trim());
-    ["name", "area"].forEach(n => f[n].setAttribute("aria-invalid", bad.includes(n)));
-    $("#formError").hidden = bad.length === 0;
-    if (bad.length) { f[bad[0]].focus(); return; }
-    const url = waLink(buildMessage(f));
-    window.__lastOrderUrl = url; // used by tests
-    toast(t("opened"));
-    const a = document.createElement("a");
-    a.href = url; a.target = "_blank"; a.rel = "noopener";
-    document.body.appendChild(a); a.click(); a.remove();
+    e.preventDefault(); const f = e.target;
+    if (checkFields([f.name, f.area], $("#formError"))) openWa(orderMessage(f));
+  });
+  $("#sendDesign").addEventListener("click", () => {
+    const d = state.design, note = $("#dNoteInput").value.trim();
+    const out = [t("designMsg"), "", `${t("cut")}: ${t(d.shape)}`, `${t("carat")}: ${d.carat} ${t("ct")}`, `${t("metal")}: ${t(d.metal)}`];
+    if (note) out.push(`${t("waNote")}: ${note}`);
+    openWa(out.join("\n"));
+  });
+  // appointment: earliest day is today (local date)
+  const now = new Date();
+  $("#vDate").min = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  $("#visitForm").addEventListener("submit", e => {
+    e.preventDefault(); const f = e.target;
+    if (!checkFields([f.name, f.date], $("#visitError"))) return;
+    const out = [t("visitMsg"), "", `${t("waName")}: ${f.name.value.trim()}`, `${t("vDate")}: ${f.date.value}`,
+      `${t("vTime")}: ${f.time.options[f.time.selectedIndex].text}`, `${t("waFor")}: ${f.for.options[f.for.selectedIndex].text}`];
+    openWa(out.join("\n"));
   });
 
-  // Links from settings
   const insta = `https://instagram.com/${CONFIG.instagram}`;
-  $("#heroInsta").href = insta; $("#footInsta").href = insta; $("#footWa").href = waLink("");
+  $("#footInsta").href = insta; $("#footWa").href = waLink("");
 
   applyLang();
-  pearl();
+  buildGem();
 })();

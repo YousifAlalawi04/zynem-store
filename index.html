@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zynem | زينم</title>
-  <meta name="claude:search" content="Zynem is a bilingual Arabic and English online jewelry store with pearl and gold rings, necklaces, earrings and bracelets. Shoppers filter and search pieces, save a wishlist, add items to a bag and send the order on WhatsApp. Deep sea blue, pearl white and gold design with a large shiny pearl that follows the pointer. Like a small Shopify store for an Instagram shop.">
-  <meta name="description" content="Zynem pearl and gold jewelry from Bahrain. Order on WhatsApp.">
-  <meta name="theme-color" content="#0F2A33">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='30%25' r='70%25'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.5' stop-color='%23EDE6EE'/%3E%3Cstop offset='1' stop-color='%23B9A9B8'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='26' fill='url(%23g)'/%3E%3C/svg%3E">
+  <meta name="claude:search" content="Zynem is a bilingual Arabic and English website for a fine jewelry and diamond designer in Bahrain. Visitors browse engagement rings and diamond pieces by cut, design their own ring with a live preview, book a private appointment and send orders on WhatsApp. Deep green and white design with a large faceted diamond that catches the light as the pointer moves. Like a luxury jeweler's Shopify store.">
+  <meta name="description" content="Zynem fine jewelry and diamonds, Bahrain. Private appointments, custom and investment pieces.">
+  <meta name="theme-color" content="#1D433F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231D433F'/%3E%3Cpath d='M20 26h24l-12 18z M20 26l5-6h14l5 6' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Manrope:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,20 +18,22 @@
 
   <header class="top">
     <a class="brand" href="#" aria-label="Zynem">
-      <span class="brand-en">Zynem</span>
+      <!-- To use your real logo: put it in images/logo.png and replace this span with <img src="images/logo.png" alt="Zynem"> -->
       <span class="brand-ar">زينم</span>
+      <span class="brand-en">ZYNEM</span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#shop" data-i18n="navShop">Shop</a>
-      <a href="#story" data-i18n="navStory">Our story</a>
+      <a href="#shop" data-i18n="navShop">Collection</a>
+      <a href="#design" data-i18n="navDesign">Design your own</a>
+      <a href="#visit" data-i18n="navVisit">Appointments</a>
     </nav>
     <div class="tools">
-      <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+      <button class="lang" id="langBtn" type="button">EN</button>
       <button class="icon-btn" id="wishBtn" type="button" aria-label="Wishlist">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
         <span class="count" id="wishCount">0</span>
       </button>
-      <button class="icon-btn" id="cartBtn" type="button" aria-label="Cart">
+      <button class="icon-btn" id="cartBtn" type="button" aria-label="Bag">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
         <span class="count" id="cartCount">0</span>
       </button>
@@ -41,20 +43,16 @@
   <main>
     <section class="hero" id="hero">
       <div class="hero-text">
-        <h1 data-i18n="heroTitle">Pearls of the Gulf, made for every day</h1>
-        <p class="hero-sub" data-i18n="heroSub">Gold and pearl pieces, designed in Bahrain. Choose what you love and order in one message on WhatsApp.</p>
+        <p class="hero-kicker" data-i18n="heroKicker">Fine jewelry and diamonds, Bahrain</p>
+        <h1 data-i18n="heroTitle">Diamonds designed around your story</h1>
+        <p class="hero-sub" data-i18n="heroSub">Engagement rings, bridal sets and investment pieces. Choose from the collection, or design your own with us.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="#shop" data-i18n="heroShop">Shop the collection</a>
-          <a class="btn btn-line" id="heroInsta" href="#" target="_blank" rel="noopener" data-i18n="heroInsta">See us on Instagram</a>
+          <a class="btn btn-light" href="#shop" data-i18n="heroShop">View the collection</a>
+          <a class="btn btn-line" href="#visit" data-i18n="heroVisit">Book a private appointment</a>
         </div>
       </div>
-      <div class="pearl-stage" id="pearlStage" aria-hidden="true">
-        <div class="orbit"></div>
-        <div class="pearl" id="pearl">
-          <div class="nacre"></div>
-          <div class="shine"></div>
-        </div>
-        <div class="pearl-shadow"></div>
+      <div class="gem-stage" id="gemStage" aria-hidden="true">
+        <svg id="gem" viewBox="0 0 600 520"></svg>
       </div>
     </section>
 
@@ -63,64 +61,102 @@
         <h2 id="shopTitle" data-i18n="shopTitle">The collection</h2>
         <label class="search">
           <span class="sr" data-i18n="search">Search</span>
-          <input id="searchInput" type="search" data-i18n-ph="searchPh" placeholder="Search jewelry">
+          <input id="searchInput" type="search" data-i18n-ph="searchPh" placeholder="Search by name, cut or metal">
         </label>
       </div>
-      <div class="filters" id="filters" role="tablist"></div>
+      <div class="filters" id="filters" role="tablist" aria-label="Category"></div>
+      <div class="shapes" id="shapes" aria-label="Diamond cut"></div>
+      <p class="sample-note" id="sampleNote" hidden data-i18n="sampleNote">Sample pieces for now. Real Zynem pieces coming soon.</p>
       <div class="grid" id="grid"></div>
-      <p class="empty" id="emptyMsg" hidden data-i18n="empty">No pieces match your search. Try another word or choose "All".</p>
+      <p class="empty" id="emptyMsg" hidden></p>
     </section>
 
-    <section class="story" id="story" aria-labelledby="storyTitle">
-      <div class="story-text">
-        <h2 id="storyTitle" data-i18n="storyTitle">Small pieces with a Bahraini story</h2>
-        <p data-i18n="storyP">Bahrain was the pearl capital of the world. Zynem brings that story into simple, modern jewelry you can wear to class, to work, or to a wedding.</p>
+    <section class="design" id="design" aria-labelledby="designTitle">
+      <div class="design-preview">
+        <div class="design-art" id="designArt"></div>
+        <p class="design-summary" id="designSummary"></p>
       </div>
-      <ol class="steps">
-        <li><strong data-i18n="step1t">Choose</strong><span data-i18n="step1">Add the pieces you love to your bag.</span></li>
-        <li><strong data-i18n="step2t">Send</strong><span data-i18n="step2">Press "Order on WhatsApp". Your order is written for you.</span></li>
-        <li><strong data-i18n="step3t">Receive</strong><span data-i18n="step3">We confirm, then deliver anywhere in Bahrain.</span></li>
-      </ol>
+      <div class="design-controls">
+        <h2 id="designTitle" data-i18n="designTitle">Design your own ring</h2>
+        <p data-i18n="designP">Pick a cut, a metal and a size. We send you real stone options and a price on WhatsApp.</p>
+        <fieldset class="choice" id="dShape"><legend data-i18n="cut">Cut</legend></fieldset>
+        <fieldset class="choice" id="dMetal"><legend data-i18n="metal">Metal</legend></fieldset>
+        <fieldset class="choice" id="dCarat"><legend data-i18n="carat">Carat</legend></fieldset>
+        <label class="field"><span data-i18n="dNote">Anything else? (optional)</span>
+          <textarea id="dNoteInput" rows="2" data-i18n-ph="dNotePh" placeholder="Budget, engraving, ring size..."></textarea></label>
+        <button class="btn btn-wa" type="button" id="sendDesign">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
+          <span data-i18n="sendDesign">Send my design on WhatsApp</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visitTitle">
+      <div class="visit-text">
+        <h2 id="visitTitle" data-i18n="visitTitle">Private appointments only</h2>
+        <p data-i18n="visitP">Meet our designer, see the stones in person, and take your time. Book a time and we confirm on WhatsApp.</p>
+      </div>
+      <form class="visit-form" id="visitForm" novalidate>
+        <label class="field"><span data-i18n="fName">Your name</span><input id="vName" name="name" required autocomplete="name"></label>
+        <div class="row">
+          <label class="field"><span data-i18n="vDate">Day</span><input id="vDate" name="date" type="date" required></label>
+          <label class="field"><span data-i18n="vTime">Time</span>
+            <select id="vTime" name="time">
+              <option value="morning" data-i18n="morning">Morning</option>
+              <option value="evening" data-i18n="evening">Evening</option>
+            </select></label>
+        </div>
+        <label class="field"><span data-i18n="vFor">I am looking for</span>
+          <select id="vFor" name="for">
+            <option value="engagement" data-i18n="forEngagement">An engagement ring</option>
+            <option value="bridal" data-i18n="forBridal">A bridal set</option>
+            <option value="custom" data-i18n="forCustom">A custom design</option>
+            <option value="investment" data-i18n="forInvestment">An investment piece</option>
+            <option value="other" data-i18n="forOther">Something else</option>
+          </select></label>
+        <p class="form-error" id="visitError" hidden data-i18n="visitError">Please write your name and choose a day.</p>
+        <button class="btn btn-wa" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
+          <span data-i18n="bookWa">Request appointment on WhatsApp</span>
+        </button>
+      </form>
     </section>
   </main>
 
   <footer class="foot">
-    <span class="brand-en">Zynem</span>
+    <a class="brand" href="#"><span class="brand-ar">زينم</span><span class="brand-en">ZYNEM</span></a>
     <div class="foot-links">
       <a id="footInsta" href="#" target="_blank" rel="noopener">Instagram</a>
       <a id="footWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
     </div>
-    <small data-i18n="rights">© Zynem. Made in Bahrain.</small>
+    <small><span data-i18n="rights">© Zynem fine jewelry. Bahrain.</span> <span id="crLine"></span></small>
   </footer>
 
-  <!-- Product window -->
   <dialog class="product-dialog" id="productDialog">
     <button class="close" type="button" data-close aria-label="Close">×</button>
     <div class="pd-body" id="pdBody"></div>
   </dialog>
 
-  <!-- Bag -->
   <div class="scrim" id="scrim" hidden></div>
   <aside class="bag" id="bag" aria-labelledby="bagTitle" aria-hidden="true">
     <div class="bag-head">
-      <h2 id="bagTitle" data-i18n="bagTitle">Your bag</h2>
+      <h2 id="bagTitle" data-i18n="bagTitle">Your selection</h2>
       <button class="close" type="button" id="bagClose" aria-label="Close">×</button>
     </div>
     <div class="bag-items" id="bagItems"></div>
     <div class="bag-foot" id="bagFoot">
-      <div class="sum"><span data-i18n="subtotal">Subtotal</span><span id="subtotal"></span></div>
-      <div class="sum"><span data-i18n="delivery">Delivery</span><span id="deliveryFee"></span></div>
       <div class="sum total"><span data-i18n="total">Total</span><span id="total"></span></div>
+      <p class="sum-note" id="ponNote" hidden data-i18n="ponNote">Some pieces are priced on request. We send you the final price on WhatsApp.</p>
       <form id="orderForm" class="order-form" novalidate>
-        <label><span data-i18n="fName">Your name</span><input name="name" required autocomplete="name"></label>
-        <label><span data-i18n="fArea">Area</span><input name="area" required data-i18n-ph="fAreaPh" placeholder="e.g. Riffa, Block 901"></label>
-        <label><span data-i18n="fNote">Note (optional)</span><textarea name="note" rows="2" data-i18n-ph="fNotePh" placeholder="Gift wrap, delivery time..."></textarea></label>
-        <p class="form-error" id="formError" hidden data-i18n="formError">Please write your name and area so we can deliver your order.</p>
+        <label class="field"><span data-i18n="fName">Your name</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span data-i18n="fArea">Area</span><input name="area" required data-i18n-ph="fAreaPh" placeholder="e.g. Riffa, Block 901"></label>
+        <label class="field"><span data-i18n="fNote">Note (optional)</span><textarea name="note" rows="2" data-i18n-ph="fNotePh" placeholder="Ring size, gift wrap, delivery time..."></textarea></label>
+        <p class="form-error" id="formError" hidden data-i18n="formError">Please write your name and area.</p>
         <button class="btn btn-wa" type="submit">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
-          <span data-i18n="orderWa">Order on WhatsApp</span>
+          <span data-i18n="orderWa">Send order on WhatsApp</span>
         </button>
-        <button class="btn btn-line" type="button" id="payOnline" disabled data-i18n="payOnline">Pay by card or BenefitPay (soon)</button>
+        <button class="btn btn-ghost" type="button" id="payOnline" disabled data-i18n="payOnline">Pay by card or BenefitPay (soon)</button>
       </form>
     </div>
   </aside>
