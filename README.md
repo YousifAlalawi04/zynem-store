@@ -1,6 +1,6 @@
 # Zynem | زينم
 
-Online jewelry store for Zynem, in Arabic and English. Customers choose pieces, then send the order on WhatsApp in one message.
+Website for Zynem fine jewelry and diamonds (@zynem_bh), in Arabic and English. Customers browse by cut, design their own ring, book a private appointment, and send orders on WhatsApp.
 
 ## Files
 
@@ -10,6 +10,7 @@ Online jewelry store for Zynem, in Arabic and English. Customers choose pieces, 
 | `css/style.css` | Colors, fonts and layout |
 | `js/config.js` | Settings: WhatsApp number, Instagram, delivery fee |
 | `js/products.js` | All products. Add, change or remove products here |
+| `add-product.html` | Helper page that writes the code for a new product |
 | `js/app.js` | Cart, languages, wishlist, WhatsApp order |
 | `images/` | Product photos |
 
@@ -21,11 +22,15 @@ Open `js/config.js` and change:
 - `instagram`: your Instagram username without @
 - `deliveryFee` and `freeDeliveryFrom`: in BHD
 
-## Add a product
+## Add a product (by hand, with a photo)
 
-1. Put the photo in `images/`, e.g. `images/dana-ring.jpg` (square or 4:5 photo works best).
-2. In `js/products.js`, copy one product block, change the values, and set `image: "images/dana-ring.jpg"`.
-3. Test the site, then save the change to GitHub.
+1. Open `add-product.html` in your browser (double-click it).
+2. Fill the form and choose the photo. Leave price empty for "Price on request".
+3. Put the photo in the `images` folder with the name the page shows.
+4. Press **Copy code**, open `js/products.js`, and paste on a new line just before the last line `];`
+5. Save, open `index.html` to check it, then upload the change to GitHub.
+
+Photos: square or 4:5, about 1200 px wide, JPG. To remove the sample products, delete their blocks in `js/products.js` and set `showSampleNote: false` in `js/config.js`.
 
 ## Put the site online (GitHub Pages)
 

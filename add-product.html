@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zynem | Add a product</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { --green: #1D433F; --mist: #EEF3F1; --ink: #14201E; --soft: #52625F; --line: rgba(20,32,30,.15); }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--mist); }
+    header { background: var(--green); color: #fff; padding: 1rem 1.25rem; }
+    header h1 { margin: 0; font-size: 1.3rem; font-weight: 500; }
+    header p { margin: .2rem 0 0; opacity: .8; font-size: .92rem; }
+    main { max-width: 980px; margin: 0 auto; padding: 1.25rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    form, .out { background: #fff; padding: 1.25rem; display: grid; gap: .85rem; align-content: start; }
+    label { display: grid; gap: .25rem; font-size: .9rem; color: var(--soft); }
+    label small { color: var(--soft); opacity: .8; }
+    input, select { width: 100%; min-height: 2.75rem; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 2px; font-size: 16px; background: #fff; color: var(--ink); }
+    input:focus, select:focus { outline: 2px solid var(--green); outline-offset: 0; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .75rem; }
+    .photo { width: 100%; aspect-ratio: 4 / 5; background: var(--mist); display: grid; place-items: center; color: var(--soft); overflow: hidden; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    pre { margin: 0; padding: 1rem; background: #0f1f1d; color: #e6f2ef; overflow-x: auto; font-size: .85rem; white-space: pre; }
+    button { min-height: 2.9rem; border: 0; border-radius: 2px; background: var(--green); color: #fff; font-size: 1rem; cursor: pointer; }
+    button:hover { background: #2C5A54; }
+    ol { margin: 0; padding-inline-start: 1.2rem; color: var(--soft); font-size: .92rem; }
+    ol li { margin-bottom: .35rem; }
+    code { background: var(--mist); padding: 0 .25rem; }
+    .err { color: #A6402C; font-size: .9rem; margin: 0; }
+    @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Add a product to Zynem</h1>
+    <p>Fill the form. Copy the code. Paste it into products.js. أضيفي قطعة جديدة</p>
+  </header>
+  <main>
+    <form id="f" autocomplete="off">
+      <div class="two">
+        <label>Name in English<input id="en" placeholder="Oval solitaire"></label>
+        <label>Name in Arabic<input id="ar" dir="rtl" placeholder="خاتم بيضاوي"></label>
+      </div>
+      <div class="two">
+        <label>Category
+          <select id="category">
+            <option value="engagement">Engagement</option><option value="rings">Rings</option>
+            <option value="necklaces">Necklaces</option><option value="earrings">Earrings</option>
+            <option value="bracelets">Bracelets</option><option value="sets">Sets</option>
+          </select></label>
+        <label>Cut
+          <select id="shape">
+            <option value="round">Round</option><option value="oval">Oval</option><option value="pear">Pear</option>
+            <option value="marquise">Marquise</option><option value="radiant">Radiant</option><option value="emerald">Emerald</option>
+            <option value="princess">Princess</option><option value="cushion">Cushion</option>
+          </select></label>
+      </div>
+      <div class="three">
+        <label>Carat<input id="carat" inputmode="decimal" placeholder="1.5"></label>
+        <label>Color<input id="color" placeholder="F"></label>
+        <label>Clarity<input id="clarity" placeholder="VS1"></label>
+      </div>
+      <div class="three">
+        <label>Metal
+          <select id="metal"><option value="white">White gold</option><option value="yellow">Yellow gold</option><option value="rose">Rose gold</option></select></label>
+        <label>Price (BHD)<input id="price" inputmode="decimal" placeholder="empty = on request"></label>
+        <label>Tag
+          <select id="tag"><option value="">None</option><option value="new">New</option><option value="bridal">Bridal</option></select></label>
+      </div>
+      <label>Photo <small>(choose the photo you will put in the images folder)</small><input id="photo" type="file" accept="image/*"></label>
+      <div class="photo" id="preview">No photo yet</div>
+      <p class="err" id="err" hidden></p>
+    </form>
+    <div class="out">
+      <strong>Your product code</strong>
+      <pre id="code"></pre>
+      <button type="button" id="copy">Copy code</button>
+      <ol>
+        <li>Put the photo in the <code>images</code> folder with this exact name: <code id="fname">—</code></li>
+        <li>Open <code>js/products.js</code>.</li>
+        <li>Paste the code on a new line just before the last line <code>];</code></li>
+        <li>Save. Open <code>index.html</code> to check it. Then tell Claude to upload the change.</li>
+      </ol>
+    </div>
+  </main>
+  <script>
+  {
+    const $ = id => document.getElementById(id);
+    let fileName = "";
+    const slug = s => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const q = s => JSON.stringify(s);
+    const num = s => { const n = parseFloat(String(s).replace(",", ".")); return isFinite(n) ? n : null; };
+    function build() {
+      const en = $("en").value.trim(), ar = $("ar").value.trim();
+      const id = slug(en) || "new-piece";
+      const price = num($("price").value), carat = num($("carat").value);
+      const lines = [
+        "  {",
+        `    id: ${q(id)},`,
+        `    category: ${q($("category").value)},`,
+        `    name: { en: ${q(en)}, ar: ${q(ar)} },`,
+        `    shape: ${q($("shape").value)}, carat: ${carat === null ? "null" : carat}, color: ${q($("color").value.trim())}, clarity: ${q($("clarity").value.trim())}, metal: ${q($("metal").value)},`,
+        `    price: ${price === null ? "null" : price}, image: ${q(fileName ? "images/" + fileName : "")}, tag: ${q($("tag").value)}`,
+        "  },"
+      ];
+      $("code").textContent = lines.join("\n");
+      $("fname").textContent = fileName || "—";
+      const missing = [!en && "English name", !ar && "Arabic name"].filter(Boolean);
+      $("err").hidden = !missing.length;
+      $("err").textContent = missing.length ? "Still missing: " + missing.join(", ") : "";
+    }
+    $("f").addEventListener("input", build);
+    $("f").addEventListener("change", build);
+    $("photo").addEventListener("change", e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      // make a safe file name: letters, numbers and dashes only
+      const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
+      const base = slug(file.name.replace(/\.[^.]+$/, "")) || slug($("en").value) || "photo";
+      // keep the photo's own name when it is already safe for the web
+      fileName = /^[A-Za-z0-9._-]+$/.test(file.name) ? file.name : base + "." + ext;
+      const url = URL.createObjectURL(file);
+      $("preview").innerHTML = "";
+      const img = new Image(); img.src = url; img.alt = "Photo preview"; $("preview").appendChild(img);
+      build();
+    });
+    $("copy").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText($("code").textContent); $("copy").textContent = "Copied"; }
+      catch (e) { const r = document.createRange(); r.selectNodeContents($("code")); getSelection().removeAllRanges(); getSelection().addRange(r); $("copy").textContent = "Selected: press Cmd+C"; }
+      setTimeout(() => $("copy").textContent = "Copy code", 1800);
+    });
+    build();
+  }
+  </script>
+</body>
+</html>

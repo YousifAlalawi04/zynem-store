@@ -1,5 +1,6 @@
 // Zynem products. These are SAMPLE products. Replace them with your real pieces.
-// To add a product: copy one block { ... }, change the values, keep the commas.
+// To add a product: use add-product.html, or copy one block { ... }, change the values.
+// Every block ends with "}," and new blocks go just before the last line "];"
 //
 // category: engagement, rings, necklaces, earrings, bracelets, sets
 // shape:    round, oval, pear, marquise, radiant, emerald, princess, cushion
@@ -65,5 +66,5 @@ const PRODUCTS = [
     name: { en: "Bridal pear set", ar: "طقم عروس الكمثرى" },
     shape: "pear", carat: 4.5, color: "F", clarity: "VS1", metal: "white",
     price: null, image: "", tag: "bridal"
-  }
+  },
 ];
